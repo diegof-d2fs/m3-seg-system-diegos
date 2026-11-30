@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="620" viewBox="0 0 1180 620" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="seta" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#355"/>
+    </marker>
+    <style>
+      .tb { fill:none; stroke:#b08900; stroke-width:1.6; stroke-dasharray:7 5; rx:14; }
+      .tblab { fill:#8a6d00; font-size:14px; font-weight:600; }
+      .box { rx:12; stroke-width:1.4; }
+      .srv { fill:#eef6ff; stroke:#0b4a8f; }
+      .cli { fill:#f4f7fb; stroke:#355; }
+      .api { fill:#fff7e6; stroke:#e3a90a; }
+      .t { fill:#0b2440; font-size:15px; font-weight:700; }
+      .s { fill:#33506a; font-size:12.5px; }
+      .fl { fill:#355; font-size:12px; }
+      .edge { stroke:#355; stroke-width:1.5; fill:none; marker-end:url(#seta); }
+      .edge2 { stroke:#0b4a8f; stroke-width:1.6; fill:none; marker-end:url(#seta); stroke-dasharray:2 3; }
+    </style>
+  </defs>
+
+  <text x="24" y="34" font-size="20" font-weight="800" fill="#0b2440">Arquitetura do laboratorio de federacao OIDC</text>
+  <text x="24" y="56" class="s">Dois Keycloaks 26.8.2 em conteineres; o curl faz o papel do cliente OIDC e, na introspeccao, do servidor de recursos.</text>
+
+  <!-- Trust boundary: Universidade -->
+  <rect class="tb" x="770" y="90" width="384" height="430" rx="14"/>
+  <text x="786" y="112" class="tblab">TB2 - Dominio da Universidade</text>
+
+  <!-- Trust boundary: Rede Docker do parceiro -->
+  <rect class="tb" x="26" y="90" width="710" height="430" rx="14"/>
+  <text x="42" y="112" class="tblab">TB1 - Rede Docker do parceiro (broker)</text>
+
+  <!-- Navegador -->
+  <rect class="box cli" x="60" y="150" width="200" height="96"/>
+  <text x="80" y="182" class="t">Navegador</text>
+  <text x="80" y="206" class="s">janela anonima;</text>
+  <text x="80" y="224" class="s">so a tela de login</text>
+
+  <!-- Terminal -->
+  <rect class="box cli" x="60" y="360" width="200" height="110"/>
+  <text x="80" y="392" class="t">Terminal (curl)</text>
+  <text x="80" y="416" class="s">cliente-teste</text>
+  <text x="80" y="434" class="s">oidc_lab.py (PKCE, JWT)</text>
+
+  <!-- Broker -->
+  <rect class="box srv" x="340" y="200" width="300" height="200"/>
+  <text x="362" y="234" class="t">kc-portal (broker)</text>
+  <text x="362" y="258" class="s">realm portal</text>
+  <text x="362" y="278" class="s">broker.localhost:8080</text>
+  <text x="362" y="304" class="s">clientes: cliente-teste, api-notas</text>
+  <text x="362" y="324" class="s">papeis: usuario, gestor</text>
+  <text x="362" y="348" class="s">IdP federado: "Entrar com a</text>
+  <text x="362" y="366" class="s">Universidade" (alias univali)</text>
+
+  <!-- IdP -->
+  <rect class="box srv" x="820" y="200" width="290" height="200"/>
+  <text x="842" y="234" class="t">idp-univali (IdP origem)</text>
+  <text x="842" y="258" class="s">realm univali</text>
+  <text x="842" y="278" class="s">idp.localhost:8081</text>
+  <text x="842" y="304" class="s">usuarios: ana, bruno, carla</text>
+  <text x="842" y="324" class="s">atributos: matricula, vinculo</text>
+  <text x="842" y="348" class="s">senha e, para docente, OTP</text>
+  <text x="842" y="366" class="s">(step-up LoA no desafio MFA)</text>
+
+  <!-- API -->
+  <rect class="box api" x="340" y="440" width="300" height="64"/>
+  <text x="362" y="468" class="t">api-notas</text>
+  <text x="362" y="490" class="s">valida tokens por introspeccao (aud)</text>
+
+  <!-- edges -->
+  <!-- navegador -> broker (auth) -->
+  <path class="edge" d="M260 190 L336 250"/>
+  <text x="268" y="214" class="fl">1 GET /auth (PKCE)</text>
+  <!-- broker -> navegador -> idp -->
+  <path class="edge2" d="M640 250 L816 250"/>
+  <text x="660" y="240" class="fl">2 2a autorizacao</text>
+  <!-- navegador -> idp (login) -->
+  <path class="edge" d="M260 170 C 520 120, 760 150, 900 196"/>
+  <text x="520" y="138" class="fl">3 login no IdP (senha + OTP)</text>
+  <!-- idp -> broker back-channel -->
+  <path class="edge2" d="M818 388 L642 388"/>
+  <text x="648" y="382" class="fl">4 code -&gt; tokens (back-channel)</text>
+  <!-- broker -> navegador callback -->
+  <path class="edge" d="M360 230 C 300 250, 300 250, 262 232"/>
+  <text x="250" y="286" class="fl">5 redirect com code</text>
+  <text x="250" y="302" class="fl">(localhost:9999)</text>
+  <!-- navegador -> terminal -->
+  <path class="edge" d="M150 246 L150 356"/>
+  <text x="156" y="306" class="fl">6 code</text>
+  <!-- terminal -> broker /token -->
+  <path class="edge" d="M260 404 L336 360"/>
+  <text x="250" y="352" class="fl">7 POST /token</text>
+  <!-- terminal -> api introspect -->
+  <path class="edge" d="M260 455 L336 472"/>
+  <text x="196" y="440" class="fl">8 /userinfo, /introspect</text>
+  <!-- api -> broker -->
+  <path class="edge" d="M490 440 L490 402"/>
+  <text x="500" y="426" class="fl">9 introspeccao</text>
+
+  <text x="26" y="556" class="s">TB1 separa o parceiro (broker + clientes) da origem; TB2 isola o dominio da Universidade. O code volta a uma porta sem</text>
+  <text x="26" y="574" class="s">servidor (localhost:9999) de proposito: o navegador mostra erro e a equipe copia o code da barra de enderecos.</text>
+</svg>

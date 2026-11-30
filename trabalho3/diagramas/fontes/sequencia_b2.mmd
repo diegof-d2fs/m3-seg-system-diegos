@@ -1,0 +1,25 @@
+
+sequenceDiagram
+    autonumber
+    actor U as Usuario (navegador)
+    participant T as Terminal (curl)
+    participant B as Broker kc-portal (portal)
+    participant I as IdP idp-univali (univali)
+    participant A as API api-notas
+
+    T->>T: oidc_lab pkce (code_verifier, code_challenge S256)
+    U->>B: GET /auth (client_id, redirect_uri, state, code_challenge)
+    B->>U: tela "Entrar com a Universidade"
+    U->>I: GET /auth (broker como cliente portal-broker)
+    U->>I: POST login-actions (senha e, se docente, OTP)
+    I-->>U: redirect com code para /broker/univali/endpoint
+    U->>B: entrega o code do IdP
+    B->>I: back-channel: troca code por tokens, valida assinatura
+    B->>B: first broker login: cria/vincula conta, aplica mappers e papeis
+    B-->>U: redirect para localhost:9999/callback?code=... (erro de conexao)
+    U-->>T: equipe copia o code da barra de enderecos
+    T->>B: POST /token (code + code_verifier + segredo do cliente)
+    B-->>T: access_token, id_token, refresh_token (emitidos pelo broker)
+    T->>B: GET /userinfo (Bearer access_token)
+    T->>A: POST /token/introspect (credenciais do api-notas)
+    A-->>T: active: true, aud, roles, matricula, identity_provider

@@ -31,22 +31,41 @@ def save(name,items):
 
 # A API é um papel simulado pelo curl. A requisição de introspecção vai ao broker.
 def sequencia():
-    a=svg_start(1500,1100)
-    xs=[150,490,850,1250]
-    labels=['Navegador / usuário','Terminal / curl','Broker · portal','IdP · univali']
+    a=svg_start(2000,1250)
+    xs=[150,650,1190,1720]
+    labels=['Usuário / navegador','Terminal (curl)','Broker kc-portal','IdP idp-univali']
     for x,label in zip(xs,labels):
-        a.extend([rect(x-135,30,270,58),text(x,66,label,20,'bold'),
-                  f'<line x1="{x}" y1="90" x2="{x}" y2="1055" stroke="#9fb2bd" stroke-dasharray="6 7"/>'])
-    steps=[(0,2,'1  Abre /auth com challenge PKCE'),(2,0,'2  Oferece login pela Universidade'),
-           (0,3,'3  Autenticação: senha e, se exigido, OTP'),(3,0,'4  Redireciona com code da origem'),
-           (0,2,'5  Entrega code ao endpoint do broker'),(2,3,'6  Back-channel: troca code e valida tokens'),
-           (2,0,'7  Retorna code do broker ao callback'),(0,1,'8  Equipe copia o code observado'),
-           (1,2,'9  POST /token: code, verifier e segredo'),(2,1,'10  Emite access, ID e refresh tokens'),
-           (1,2,'11  /userinfo com Bearer access token'),(1,2,'12  /introspect como api-notas autenticado'),
-           (2,1,'13  Resultado: active, audiência e claims')]
+        a.extend([rect(x-135,25,270,62,'#eeebff','#9471df'),text(x,64,label,22),
+                  f'<line x1="{x}" y1="87" x2="{x}" y2="1180" stroke="#9471df" stroke-width="2"/>'])
+    steps=[(1,1,'Gerar code_verifier e code_challenge S256'),
+           (0,2,'GET /auth (client_id, redirect_uri, state, code_challenge)'),
+           (2,0,'Tela: Entrar com a Universidade'),
+           (0,3,'GET /auth (broker como cliente portal-broker)'),
+           (0,3,'POST login-actions: senha e, se exigido, OTP'),
+           (3,0,'Redirect com code para /broker/univali/endpoint'),
+           (0,2,'Navegador entrega o code do IdP'),
+           (2,3,'Back-channel: troca code por tokens e valida assinatura'),
+           (2,2,'Primeiro login: cria ou vincula conta; aplica mappers'),
+           (2,0,'Redirect ao callback localhost:9999 com code do broker'),
+           (0,1,'Equipe copia o code da barra de endereços'),
+           (1,2,'POST /token (code, code_verifier e segredo do cliente)'),
+           (2,1,'Access token, ID token e refresh token emitidos pelo broker'),
+           (1,2,'GET /userinfo com Bearer access token'),
+           (1,2,'POST /token/introspect: curl usa credenciais de api-notas'),
+           (2,1,'Resposta: active, aud, roles e claims')]
     for i,(src,dst,label) in enumerate(steps):
-        y=130+i*69
-        a.append(arrow(xs[src],y,xs[dst],y)); a.append(text((xs[src]+xs[dst])/2,y-10,label,19))
+        y=130+i*65
+        x1,x2=xs[src],xs[dst]
+        if src==dst:
+            a.append(f'<path d="M{x1} {y} c100 -35 100 35 0 0" fill="none" stroke="#303030" stroke-width="2"/>')
+            a.append(arrow(x1+14,y+4,x1,y))
+            a.append(text(x1+85,y-22,label,20,'normal','start'))
+        else:
+            a.append(arrow(x1,y,x2,y))
+            a.append(text((x1+x2)/2,y-12,label,20))
+        a.append(f'<circle cx="{x1}" cy="{y}" r="17" fill="#303030"/>')
+        a.append(f'<text x="{x1}" y="{y+7}" font-family="Arial" font-size="20" text-anchor="middle" fill="white">{i+1}</text>')
+    a.append(text(1000,1220,'api-notas é um registro de cliente; o curl simula o servidor de recursos.',20))
     save('sequencia_b2',a)
 
 def dfd():

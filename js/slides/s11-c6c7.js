@@ -11,12 +11,12 @@ export default () => SlideLayout({
       <div class="apm-stack" style="gap:20px;justify-content:center">
         ${Card({ accent: "turquoise", style: compact, title: "C6 · redirect URI", children: Bullets({ size: 22, items: [
           "URI não cadastrada (evil.localhost): <strong>recusada</strong>, status 400",
-          "Curinga reabriria o risco de <strong>open redirect</strong> e roubo do code",
+          "Com curinga, o <strong>code chegou ao endereço</strong> evil.localhost",
         ] }) })}
         ${Card({ accent: "orange", style: compact, title: "C7 · força bruta", children: Bullets({ size: 22, accent: "orange", items: [
           "Após 5 falhas, a conta é <strong>bloqueada</strong> temporariamente",
           "A senha certa também é recusada, com a <strong>mesma mensagem</strong>",
-          "Mensagem genérica evita a <strong>enumeração</strong> de usuários",
+          "Mensagem genérica reduz informações para <strong>enumeração</strong>",
         ] }) })}
         ${Highlight({ accent: "orange", children: "O bloqueio é defesa, mas também vetor de <strong>negação de serviço</strong>. A RFC 9700 desaconselha o ROPC." })}
       </div>

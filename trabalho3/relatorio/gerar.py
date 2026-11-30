@@ -131,6 +131,12 @@ class Report:
         self.style("Pergunta M3", 12, a.JUSTIFY, (0, 3), 20.7, 1.25)
         for n in ("Heading 1", "Heading 2", "Heading 3", "Legenda M3"):
             self.doc.styles[n].paragraph_format.keep_with_next = True
+        # Remove bordas herdadas do modelo padrão do Word, inclusive as linhas azuis do título.
+        for style in self.doc.styles:
+            ppr = style.element.find(qn("w:pPr"))
+            if ppr is not None:
+                for border in ppr.findall(qn("w:pBdr")):
+                    ppr.remove(border)
         self.doc.styles["Indice M3"].paragraph_format.tab_stops.add_tab_stop(
             Cm(15.92), WD_TAB_ALIGNMENT.RIGHT, WD_TAB_LEADER.DOTS)
 
@@ -362,7 +368,7 @@ class Report:
         self.figura("Provedor de origem pede o OTP após a senha para a docente (nível 1 e 2)",
                     EVID / "navegador" / "mfa_carla_03_pede_otp.png",
                     source="janela anônima, captura com data e hora.", width=12.5)
-        self.figura("acr_origem distingue login com MFA (carla, 2) e sem MFA (ana, 1)",
+        self.figura("Token de carla após MFA: acr do broker 1 e acr_origem 2",
                     EVID / "terminal" / "mfa_carla_troca.png",
                     source="saída do terminal, valores sensíveis mascarados.", width=14.5)
 
@@ -371,6 +377,8 @@ class Report:
                "laboratório em que ele aparece. O Quadro " + str(self.qn + 2) + " apresenta o modelo de ameaças "
                "do fluxo federado, com uma ameaça por categoria STRIDE, indicando quais foram testadas na Parte C "
                "e quais permanecem plausíveis.")
+        self.p("No DFD, TB1 identifica o domínio do parceiro e TB2 o domínio da Universidade, como na Figura 1. O curl simula os papéis de cliente e servidor de recursos.")
+        self.figura("DFD do login federado e fronteiras de confiança", DIAG / "dfd_federacao.png")
         self.quadro("Conceitos da disciplina no laboratório", ("Conceito (unidade)", "Onde aparece"),
                     [(a, b) for a, b in T.CONCEITOS], (5.6, 10.4))
         self.quadro("Modelo de ameaças STRIDE do fluxo federado",

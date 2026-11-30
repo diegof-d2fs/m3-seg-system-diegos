@@ -1,0 +1,11 @@
+# 30/11/2026 10:19:03 (UTC-03)
+$ echo "Access Token Lifespan do realm portal reduzido para 120 s"
+Access Token Lifespan do realm portal reduzido para 120 s
+$ $JSON token_type expires_in < c5_tempo_vida_troca.tokens.json
+{
+  "token_type": "Bearer",
+  "expires_in": 120
+}
+$ echo "validade medida no token (exp - iat):"; python -c "import sys,json,base64;p=sys.argv[1].split('.')[1];d=json.loads(base64.urlsafe_b64decode(p+'='*(-len(p)%4)));print(d['exp']-d['iat'],'s')" "$AT_CURTO"
+validade medida no token (exp - iat):
+120 s

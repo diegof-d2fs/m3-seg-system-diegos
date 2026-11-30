@@ -103,9 +103,10 @@ class Navegador:
 class Sessao:
     """Uma janela anônima: contexto novo, sem cookies de execuções anteriores."""
 
-    def __init__(self, nav, nome, otp_segredos=None, vincular=None):
+    def __init__(self, nav, nome, otp_segredos=None, vincular=None, retorno=CALLBACK):
         self.nav = nav
         self.nome = nome
+        self.retorno = retorno  # endereço de retorno observado (C6 usa o do atacante)
         self.ctx = nav.browser.new_context(viewport={"width": nav.largura, "height": nav.altura},
                                            locale="en-US")
         self.page = self.ctx.new_page()
@@ -118,7 +119,7 @@ class Sessao:
         self.page.on("response", self._resp)
 
     def _req(self, r):
-        if r.url.startswith(CALLBACK) and self.callback is None:
+        if r.url.startswith(self.retorno) and self.callback is None:
             self.callback = r.url
         if r.resource_type in ("document",) or r.method == "POST":
             self.requisicoes.append({"t": time.time(), "metodo": r.method, "url": r.url,

@@ -7,7 +7,7 @@ sequenceDiagram
     participant T as Terminal (curl)
     participant B as Broker kc-portal (portal)
     participant I as IdP idp-univali (univali)
-    participant A as API api-notas
+    Note over T: curl também simula a API api-notas
 
     T->>T: oidc_lab pkce (code_verifier, code_challenge S256)
     U->>B: GET /auth (client_id, redirect_uri, state, code_challenge)
@@ -23,8 +23,8 @@ sequenceDiagram
     T->>B: POST /token (code + code_verifier + segredo do cliente)
     B-->>T: access_token, id_token, refresh_token (emitidos pelo broker)
     T->>B: GET /userinfo (Bearer access_token)
-    T->>A: POST /token/introspect (credenciais do api-notas)
-    A-->>T: active: true, aud, roles, matricula, identity_provider
+    T->>B: POST /token/introspect (credenciais do api-notas)
+    B-->>T: active: true, aud, roles, matricula, identity_provider
 """
 
 # DFD do fluxo federado (ponte com a M2): entidades, processos, armazenamentos e fronteiras.
@@ -39,12 +39,12 @@ flowchart LR
     E3["E3 Terminal curl<br/>(cliente OIDC)"]:::ent
     E4["E4 API api-notas<br/>(servidor de recursos)"]:::ent
 
-    subgraph TB1[TB1 Dominio da Universidade]
+    subgraph TB2[TB2 Dominio da Universidade]
       P1["P1 IdP idp-univali<br/>realm univali"]:::proc
       D1[("D1 Usuarios e<br/>credenciais - IdP")]:::store
       D4[("D4 Sessoes - IdP")]:::store
     end
-    subgraph TB2[TB2 Rede do Parceiro Docker]
+    subgraph TB1[TB1 Rede do Parceiro Docker]
       P2["P2 Broker kc-portal<br/>realm portal"]:::proc
       D2[("D2 Contas federadas<br/>e vinculos")]:::store
       D3[("D3 Sessoes e tokens<br/>- broker")]:::store

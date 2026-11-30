@@ -1,0 +1,12 @@
+# 30/11/2026 10:19:00 (UTC-03)
+$ echo "aud do token emitido com o mapper restaurado:"
+aud do token emitido com o mapper restaurado:
+$ $LAB decodificar "$AT_COM_AUD" | grep -A3 '"aud"'
+  "aud": [
+    "api-notas",
+    "account"
+  ],
+$ echo -n "introspeccao pelo api-notas: "; curl -s -u "$API:$SEGREDO_API" -d "token=$AT_COM_AUD" $BROKER/token/introspect | $JSON active
+introspeccao pelo api-notas: {
+  "active": true
+}

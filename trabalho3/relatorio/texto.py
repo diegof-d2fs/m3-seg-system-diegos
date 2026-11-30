@@ -33,7 +33,7 @@ PARTICIPACAO = [
     (AUTHORS[0], "Parte A", "Construção da federação OIDC, mappers e análise de minimização de dados (LGPD)."),
     (AUTHORS[1], "Parte B", "Fluxos Authorization Code com PKCE, Device Grant e comandos curl."),
     (AUTHORS[2], "Parte C", "Experimentos de ataque e defesa e modelagem STRIDE do fluxo federado."),
-    (AUTHORS[3], "Desafio MFA", "Níveis 1 a 3 de MFA, segundo provedor mock, exportação e repositório Git."),
+    (AUTHORS[3], "Desafio MFA", "Níveis 1 a 3 de MFA, exportação e repositório Git."),
 ]
 
 INTRO = """\
@@ -71,11 +71,11 @@ A autenticação multifator (MFA) combina fatores de categorias diferentes, como
 
 # --------------------------------------------------------------- Ambiente
 AMBIENTE = """\
-O laboratório é composto por dois servidores Keycloak em contêineres, orquestrados por um arquivo docker-compose. O serviço idp-univali é o provedor de identidade de origem, exposto em http://idp.localhost:8081, com o realm univali. O serviço kc-portal é o broker do parceiro, exposto em http://broker.localhost:8080, com o realm portal. Um terceiro serviço opcional, um mock-oauth2-server em http://mock.localhost:8082, foi usado no experimento de federação com outro provedor. Não há aplicação no ambiente: o curl exerce o papel do cliente OIDC e, na introspecção, o papel do servidor de recursos, enquanto o navegador é usado apenas para a tela de login.
+O laboratório é composto por dois servidores Keycloak em contêineres, orquestrados por um arquivo docker-compose. O serviço idp-univali é o provedor de identidade de origem, exposto em http://idp.localhost:8081, com o realm univali. O serviço kc-portal é o broker do parceiro, exposto em http://broker.localhost:8080, com o realm portal. Um terceiro serviço opcional, mock-oauth2-server em http://mock.localhost:8082, está disponível no compose, mas a federação com ele não foi realizada. Não há aplicação no ambiente: o curl exerce o papel do cliente OIDC e, na introspecção, o papel do servidor de recursos, enquanto o navegador é usado apenas para a tela de login.
 
 A Figura 1 adapta a arquitetura do roteiro ao que foi efetivamente montado, com as duas fronteiras de confiança. A fronteira TB1 separa a rede do parceiro, onde ficam o broker e os clientes, da origem das credenciais. A fronteira TB2 isola o domínio da Universidade, onde a senha e o segundo fator são verificados. Os nomes de host terminados em localhost são resolvidos de forma consistente pelo navegador, pelo curl e pelos contêineres.
 
-As imagens foram fixadas por digest para garantir a reprodução exata do que foi analisado. O Keycloak foi executado na tag 26.8.2, com digest sha256:7e66a96e4739239070aeaf72e4c5decf0f7f682cfc725b9f7ea2b336eaba38b3. O provedor alternativo usou a imagem mock-oauth2-server 2.1.10, com digest sha256:65d4ed47ce094cc3849e41e03499bfb32372d69c726ec22b3d5a19eba9bc787e. Os dois Keycloaks sobem vazios, apenas com o usuário administrador de inicialização, e toda a configuração de realms, clientes, usuários e federação foi feita pela equipe.
+As imagens foram fixadas por digest para garantir a reprodução exata do que foi analisado. O Keycloak foi executado na tag 26.8.2, com digest sha256:7e66a96e4739239070aeaf72e4c5decf0f7f682cfc725b9f7ea2b336eaba38b3. O serviço opcional usa a imagem mock-oauth2-server 2.1.10, com digest sha256:65d4ed47ce094cc3849e41e03499bfb32372d69c726ec22b3d5a19eba9bc787e. Os dois Keycloaks sobem vazios, apenas com o usuário administrador de inicialização, e toda a configuração de realms, clientes, usuários e federação foi feita pela equipe.
 
 A configuração da Parte A foi aplicada por scripts próprios que chamam a API administrativa do Keycloak, na pasta trabalho3/configuracao. A opção por script, em vez do preenchimento manual do console, tornou a montagem repetível a partir do zero e evitou divergências entre execuções, mas cada passo corresponde exatamente a uma ação descrita no roteiro e foi conferido no console administrativo, cujas capturas constam das evidências. As senhas de administrador e os segredos de cliente são lidos de variáveis de ambiente e de um arquivo fora do repositório; no relatório e no Git aparecem apenas marcadores ou os quatro primeiros caracteres."""
 
@@ -96,17 +96,17 @@ No broker foram criados o realm portal, os papéis usuario e gestor e a atribui�
 
 Por fim foram registrados os dois clientes de teste no broker. O cliente-teste, confidencial, habilita o fluxo padrão e o Device Authorization Grant, usa PKCE em S256 e carrega três mapeadores: o atributo matricula, a audiência audiencia-api-notas apontando para o api-notas e a nota de sessão origem-da-credencial, que expõe o provedor de origem no claim identity_provider. O cliente api-notas não habilita nenhum fluxo e existe apenas para se autenticar no endpoint de introspecção. A regra de audiência do Keycloak é o que torna o api-notas necessário no claim aud: a introspecção só responde que o token está ativo quando o cliente que pergunta está na audiência do token.
 
-A decisão sobre quais claims federar foi tomada à luz do princípio da necessidade da LGPD, que recomenda compartilhar apenas o indispensável à finalidade. O Quadro 2 registra cada claim e a justificativa. Cada claim que sai da origem é um dado pessoal compartilhado com outro controlador, e por isso o provedor de origem deveria enviar somente o necessário ao Portal. O critério de conclusão da Parte A foi atingido: o login federado funcionou para os três usuários, com carla recebendo o papel gestor e ana e bruno sem ele, e os claims matricula e identity_provider presentes no token."""
+A decisão sobre quais claims federar foi tomada à luz do princípio da necessidade da LGPD, que recomenda compartilhar apenas o indispensável à finalidade. O Quadro 1 registra cada claim e a justificativa. Cada claim que sai da origem é um dado pessoal compartilhado com outro controlador, e por isso o provedor de origem deveria enviar somente o necessário ao Portal. O critério de conclusão da Parte A foi atingido: o login federado funcionou para os três usuários, com carla recebendo o papel gestor e ana e bruno sem ele, e os claims matricula e identity_provider presentes no token."""
 
 # --------------------------------------------------------------- Parte B
 PARTE_B = """\
-Todos os comandos da Parte B estão no arquivo comandos_curl.sh e foram executados em ordem, a partir das variáveis do bloco inicial. A coleta das evidências foi automatizada por um conjunto de scripts em trabalho3/automacao, que executam os mesmos comandos no bash, registram a saída com a data e a hora e percorrem as telas de login em uma janela anônima, salvando a aba de rede equivalente à do DevTools com a opção de preservar o log. Os tokens completos ficam fora do repositório; as evidências versionadas trazem os valores mascarados.
+Todos os comandos da Parte B estão no arquivo comandos_curl.sh e foram executados em ordem, a partir das variáveis do bloco inicial. A coleta das evidências foi automatizada por um conjunto de scripts em trabalho3/automacao, que executam os mesmos comandos no bash, registram a saída com a data e a hora e percorrem as telas de login em uma janela anônima, salvando a aba de rede equivalente à do DevTools com a opção de preservar o log. Os tokens completos ficam fora do repositório; as evidências versionadas trazem os valores mascarados. As imagens de terminal são renderizações dos registros de comandos e respostas, não capturas diretas do terminal. Nas imagens do navegador, a moldura e o horário são adicionados pela automação; a tela de erro do callback é uma reconstrução a partir da URL observada.
 
 A descoberta e as chaves públicas, no bloco B1, confirmaram o emissor, os endpoints, os tipos de concessão e os algoritmos suportados, além do kid de cada realm. O realm portal publica como emissor http://broker.localhost:8080/realms/portal e uma chave de assinatura RS256 com um kid próprio, distinto do kid do realm univali, o que já antecipa a resposta de uma das perguntas obrigatórias: o token que o curl recebe é assinado pelo broker, não pela origem.
 
 O fluxo Authorization Code com PKCE, no bloco B2, foi executado para ana, bruno e carla. A ferramenta local gerou o code_verifier e o code_challenge, a URL de autorização foi aberta em uma janela anônima, o login foi feito no provedor de origem e o navegador terminou com erro de conexão em localhost:9999, com o code preservado na barra de endereços. A troca do code pelos tokens, com o code_verifier e o segredo do cliente, retornou o access token, o ID token e o refresh token. A decodificação confirmou o papel gestor em realm_access.roles apenas para carla e a presença de matricula e identity_provider nos três casos. O Device Authorization Grant, no bloco B3, devolveu a resposta authorization_pending antes do login e os tokens depois do consentimento na tela de concessão de acesso ao cliente-teste.
 
-O uso, a consulta e a renovação do token, no bloco B4, confirmaram o funcionamento do endpoint userinfo com o Bearer token, da introspecção pelo api-notas, que respondeu active true com a audiência e os papéis, e da renovação por refresh token, que emitiu um novo access token com nova validade e mesmo identificador de sessão. A Figura 2 resume o fluxo federado como diagrama de sequência, e o Quadro 3 lista as requisições observadas no navegador durante o B2, com a fronteira cruzada em cada passo."""
+O uso, a consulta e a renovação do token, no bloco B4, confirmaram o funcionamento do endpoint userinfo com o Bearer token, da introspecção pelo api-notas, que respondeu active true com a audiência e os papéis, e da renovação por refresh token, que emitiu um novo access token com nova validade e mesmo identificador de sessão. A Figura 3 resume o fluxo federado como diagrama de sequência, e o Quadro 2 lista as requisições observadas no navegador durante o B2, com a fronteira cruzada em cada passo."""
 
 # Requisições do navegador (B2) - quadro
 REQUISICOES_B2 = [
@@ -172,18 +172,18 @@ PARTE_C = [
      "Mostrar que o access token funciona de outra sessão e que o logout por back-channel o invalida.",
      "O access token, usado em uma sessão sem cookies ou credenciais, respondeu 200 no userinfo, e a introspecção antes do logout retornou active true. Após o logout por back-channel, a introspecção retornou active false, o userinfo respondeu 401 e a renovação por refresh token retornou invalid_grant por sessão inativa.",
      "O token é do portador, de modo que vale de qualquer máquina até expirar ou ser revogado. O logout por back-channel encerra a sessão e invalida os tokens associados. Uma API que valida o JWT apenas localmente continuaria aceitando o token roubado até a expiração.",
-     "Reduzir o tempo de vida do access token diminui a janela de uso de um token roubado; a introspecção elimina a janela ao custo de uma chamada por verificação.",
+     "Ao reduzir a validade para 120 segundos, o token emitido apresentou expires_in e exp menos iat iguais a 120 segundos; a configuração de 300 segundos foi restaurada. A introspecção permite verificar o estado atual do token mediante consulta ao servidor.",
      "Mitigações: tempo de vida curto, introspecção, rotação de refresh token, vínculo do token ao cliente (DPoP, RFC 9449) e uso de TLS."),
     ("C6", "Validação de redirect URI", "CWE-601 / A01, A02", "Tampering / Autenticidade",
      "Testar uma redirect URI não cadastrada e o efeito de cadastrar um curinga.",
-     "A autorização com redirect_uri apontando para evil.localhost foi recusada com erro de redirect inválido, e a tela de erro retornou status 400. O cadastro de um curinga como redirect URI, feito de forma temporária, passaria a entregar o code ao endereço do atacante.",
+     "A autorização com redirect_uri apontando para evil.localhost foi recusada com erro de redirect inválido, e a tela de erro retornou status 400. Com o curinga cadastrado temporariamente, o redirecionamento entregou o code ao endereço evil.localhost.",
      "O Keycloak compara a redirect_uri com a lista exata cadastrada e recusa qualquer URI não registrada. A URI exata é a defesa; o curinga reabre o risco de open redirect e roubo do code.",
      "Com o curinga, o code é entregue a um endereço arbitrário, o que permite o roubo do code; por isso a URI exata foi restaurada.",
      "Evitar curingas em redirect URIs e manter a lista restrita ao estritamente necessário."),
     ("C7", "Força bruta no provedor de origem", "CWE-307 / A07", "Spoofing e Denial of Service / Disponibilidade",
      "Observar o bloqueio temporário após falhas sucessivas e a mensagem genérica de erro.",
      "Com a detecção de força bruta ligada e o cliente teste-senha, seis senhas erradas seguidas retornaram a mesma mensagem genérica de credenciais inválidas. Em seguida, a senha correta de bruno também foi recusada com a mesma mensagem, porque a conta estava temporariamente bloqueada.",
-     "A detecção de força bruta bloqueia a conta por tempo determinado após o número configurado de falhas. A mensagem é sempre a mesma para não permitir a enumeração de usuários.",
+     "A detecção de força bruta bloqueia a conta por tempo determinado após o número configurado de falhas. A resposta genérica observada reduz a informação disponível para enumerar usuários; o teste realizado não comprova a ausência de outros canais de enumeração.",
      "O bloqueio por falhas é a defesa; o afrouxamento consistiria em desligá-lo, o que reabriria a tentativa exaustiva de senhas. O cliente teste-senha foi desabilitado ao final.",
      "O bloqueio pode ser usado para negar serviço a contas alheias; a RFC 9700 desaconselha o ROPC justamente por expor a senha diretamente ao cliente."),
 ]
@@ -196,7 +196,7 @@ No nível 2, em vez de configurar usuário por usuário, foi criado um fluxo de 
 
 No nível 3 a questão é se a garantia de autenticação chega ao token. Sem ajuste, o access token emitido pelo broker mantém acr igual a 1 mesmo após o segundo fator, de modo que quem consome o token não sabe que houve MFA. Para distinguir os dois casos, foi configurado o mapeamento de níveis de garantia no provedor de origem, com o subfluxo de OTP exigindo o nível 2, de modo que o docente que passa pelo OTP atinge acr 2 na origem. No broker, um mapeador importa o acr da origem para um atributo da conta federada, e um mapeador de atributo o repassa no token como o claim acr_origem. O resultado foi observado na prática: o token de ana traz acr_origem igual a 1 e o de carla traz acr_origem igual a 2, enquanto o acr do próprio broker permanece 1, porque o broker reemite a identidade com o seu próprio contexto de autenticação. Assim, o recurso que consome o token do broker consegue distinguir o login com e sem MFA pelo claim acr_origem.
 
-A discussão que o roteiro propõe se resolve com essa observação. Em uma federação, a MFA acontece na origem, que é quem detém a credencial e o segundo fator, mas a decisão de acesso é do broker e do recurso. Por isso o sinal de que houve um segundo fator precisa ser transportado de forma explícita e confiável até o token, como foi feito com o acr_origem. A relação com os níveis AAL do NIST SP 800-63-4 é direta: o acr funciona como um indicador do nível de garantia alcançado, e cabe a quem consome o token exigir o nível adequado ao risco do acesso."""
+A discussão que o roteiro propõe se resolve com essa observação. Em uma federação, a MFA acontece na origem, que é quem detém a credencial e o segundo fator, mas a decisão de acesso é do broker e do recurso. Por isso o sinal de que houve um segundo fator precisa ser transportado de forma explícita e confiável até o token, como foi feito com o acr_origem. O acr_origem é um indicador definido nesta configuração; os valores 1 e 2 não demonstram, por si só, conformidade com os níveis AAL do NIST SP 800-63-4. Essa equivalência exigiria avaliar todos os requisitos aplicáveis."""
 
 # --------------------------------------------------------------- Conceitos + STRIDE
 CONCEITOS = [
@@ -206,18 +206,18 @@ CONCEITOS = [
     ("Não repúdio e rastreabilidade (U1)", "Eventos de usuário e de administração habilitados; registro do login federado, do reuso de code e da revogação."),
     ("Disponibilidade (U1)", "Bloqueio por força bruta como vetor de negação de serviço (C7)."),
     ("OWASP Top 10:2025 (U1/U2)", "A07 em C1 a C5 e C7; A01 em C1 e C6; A02 na discussão de curinga e Trust Email; A04 no uso de HTTP sem TLS."),
-    ("Modelagem de ameaças STRIDE (U2)", "Modelo do fluxo federado no Quadro 8, com uma ameaça por categoria."),
+    ("Modelagem de ameaças STRIDE (U2)", "Modelo do fluxo federado no Quadro 4, com uma ameaça por categoria."),
     ("Controles lógicos e criptográficos (U3)", "PKCE, validação de JWT, introspecção, detecção de força bruta e TLS; o laboratório usa HTTP, e em produção o TLS é obrigatório."),
     ("MFA, RBAC, OAuth 2.0 e OIDC, JWT e Keycloak (U4)", "Partes A a C e desafio de MFA."),
 ]
 
 STRIDE_MODELO = [
-    ("Spoofing", "Atacante", "Reusar um code interceptado para obter tokens", "code (F4, F5)", "Ausência de prova de posse do cliente", "Personificação do usuário", "Testada em C2 e C3 (PKCE e uso único)"),
-    ("Tampering", "Atacante", "Adulterar o payload do token para elevar papéis", "access token (F11)", "Confiança no conteúdo sem validar a assinatura", "Acesso indevido como gestor", "Testada em C1 (validação da assinatura)"),
-    ("Repudiation", "Usuário ou atacante", "Negar ações por falta de registro", "Eventos (D5)", "Eventos desabilitados", "Perda de rastreabilidade", "Mitigada: eventos de usuário e admin habilitados"),
-    ("Information Disclosure", "Parceiro", "Receber mais dados pessoais do que o necessário", "claims (F6)", "Mapeamento amplo de claims", "Exposição de dados pessoais", "Plausível: mitigada pela minimização na Parte A"),
-    ("Denial of Service", "Atacante", "Bloquear contas alheias por tentativas forçadas", "login (F3)", "Bloqueio por falhas sem contexto", "Indisponibilidade de contas", "Testada em C7 (bloqueio e enumeração)"),
-    ("Elevation of Privilege", "Atacante", "Forjar token sem assinatura (alg none)", "access token (F11)", "Aceitar algoritmo none", "Elevação a gestor", "Testada em C1 (lista fixa de algoritmos)"),
+    ("Spoofing", "Atacante", "Reusar um code interceptado para obter tokens", "authorization code", "Ausência de prova de posse do cliente", "Personificação do usuário", "Testada em C2 e C3 (PKCE e uso único)"),
+    ("Tampering", "Atacante", "Adulterar o payload do token para elevar papéis", "access token (F4)", "Confiança no conteúdo sem validar a assinatura", "Acesso indevido como gestor", "Testada em C1 (validação da assinatura)"),
+    ("Repudiation", "Usuário ou atacante", "Negar ações por falta de registro", "Eventos (D2)", "Eventos desabilitados", "Perda de rastreabilidade", "Rastreabilidade ampliada por eventos; não repúdio não demonstrado"),
+    ("Information Disclosure", "Parceiro", "Receber mais dados pessoais do que o necessário", "claims federados", "Mapeamento amplo de claims", "Exposição de dados pessoais", "Plausível: mitigada pela minimização na Parte A"),
+    ("Denial of Service", "Atacante", "Bloquear contas alheias por tentativas forçadas", "login no IdP", "Bloqueio por falhas sem contexto", "Indisponibilidade de contas", "Testada em C7 (bloqueio e enumeração)"),
+    ("Elevation of Privilege", "Atacante", "Forjar token sem assinatura (alg none)", "access token (F4)", "Aceitar algoritmo none", "Elevação a gestor", "Testada em C1 (lista fixa de algoritmos)"),
 ]
 
 # --------------------------------------------------------------- Conclusão
@@ -230,14 +230,16 @@ A principal limitação é o uso de HTTP em todo o ambiente, adequado ao laborat
 
 # Declaração de uso de IA (exigida pelo roteiro)
 IA = """\
-Ferramentas de inteligência artificial foram usadas como apoio na organização do texto, na revisão de redação e na automação de capturas de evidência e de diagramas. Toda a configuração do laboratório, os comandos executados e os resultados descritos foram verificados pela equipe no ambiente local, e as evidências correspondentes constam da pasta trabalho3/evidencias. As decisões técnicas, a classificação das ameaças e as conclusões são de responsabilidade da equipe."""
+Ferramentas de inteligência artificial foram usadas como apoio na organização do texto, na revisão de redação e na automação de capturas de evidência e de diagramas. A configuração, os comandos e os resultados foram exercitados no ambiente local, e as evidências correspondentes constam da pasta trabalho3/evidencias. As decisões técnicas, a classificação das ameaças e as conclusões são de responsabilidade da equipe."""
 
 BIB = [
     "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018.",
     "DENNISS, W. et al. RFC 8628: OAuth 2.0 Device Authorization Grant. [S. l.]: IETF, 2019.",
+    "FETT, D. et al. RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP). [S. l.]: IETF, 2023.",
     "HARDT, D. (ed.). RFC 6749: The OAuth 2.0 Authorization Framework. [S. l.]: IETF, 2012.",
     "JONES, M.; BRADLEY, J.; SAKIMURA, N. RFC 7519: JSON Web Token (JWT). [S. l.]: IETF, 2015.",
     "KEYCLOAK. Server Administration Guide. [S. l.]: Keycloak, 2026. Disponível em: https://www.keycloak.org/documentation. Acesso em: 29 nov. 2026.",
+    "LODDERSTEDT, T. et al. RFC 9700: Best Current Practice for OAuth 2.0 Security. [S. l.]: IETF, 2025.",
     "NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY. SP 800-63-4: Digital Identity Guidelines. Gaithersburg: NIST, 2025.",
     "OPENID FOUNDATION. OpenID Connect Core 1.0. [S. l.]: OpenID Foundation, 2014. Disponível em: https://openid.net/specs/openid-connect-core-1_0.html. Acesso em: 29 nov. 2026.",
     "OWASP FOUNDATION. OWASP Top 10:2025. [S. l.]: OWASP Foundation, 2025. Disponível em: https://owasp.org. Acesso em: 29 nov. 2026.",

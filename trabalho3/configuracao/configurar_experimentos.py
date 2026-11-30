@@ -54,6 +54,24 @@ def cliente_teste_senha(ativo):
     print(f"[c7] cliente teste-senha {'habilitado' if ativo else 'desabilitado'}")
 
 
+def redirect_curinga(ativo):
+    """C6: troca temporariamente a redirect URI exata do cliente-teste por um curinga."""
+    kc = broker_admin()
+    c = kc.client("portal", "cliente-teste")
+    c["redirectUris"] = ["*"] if ativo else ["http://localhost:9999/callback"]
+    kc.put(f"/portal/clients/{c['id']}", c)
+    print(f"[c6] redirect URIs do cliente-teste: {c['redirectUris']}")
+
+
+def tempo_access_token(segundos):
+    """C5: Access Token Lifespan do realm portal (Realm settings > Tokens)."""
+    kc = broker_admin()
+    r = kc.get("/portal")
+    r["accessTokenLifespan"] = int(segundos)
+    kc.put("/portal", r)
+    print(f"[c5] accessTokenLifespan do portal = {segundos} s")
+
+
 def limpar_bloqueio(username="bruno"):
     kc = idp_admin()
     u = kc.user("univali", username)

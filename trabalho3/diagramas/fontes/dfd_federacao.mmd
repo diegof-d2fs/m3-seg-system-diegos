@@ -9,12 +9,12 @@ flowchart LR
     E3["E3 Terminal curl<br/>(cliente OIDC)"]:::ent
     E4["E4 API api-notas<br/>(servidor de recursos)"]:::ent
 
-    subgraph TB1[TB1 Dominio da Universidade]
+    subgraph TB2[TB2 Dominio da Universidade]
       P1["P1 IdP idp-univali<br/>realm univali"]:::proc
       D1[("D1 Usuarios e<br/>credenciais - IdP")]:::store
       D4[("D4 Sessoes - IdP")]:::store
     end
-    subgraph TB2[TB2 Rede do Parceiro Docker]
+    subgraph TB1[TB1 Rede do Parceiro Docker]
       P2["P2 Broker kc-portal<br/>realm portal"]:::proc
       D2[("D2 Contas federadas<br/>e vinculos")]:::store
       D3[("D3 Sessoes e tokens<br/>- broker")]:::store

@@ -11,12 +11,12 @@ export default () => SlideLayout({
         rows: [
           ["S · Spoofing", "Reusar um code interceptado", "code", "Testada: C2 e C3"],
           ["T · Tampering", "Adulterar o payload do token", "access token", "Testada: C1"],
-          ["R · Repudiation", "Negar ações sem registro", "eventos", "Mitigada: eventos ligados"],
+          ["R · Repudiation", "Negar ações sem registro", "eventos", "Eventos ajudam a rastrear"],
           ["I · Info Disclosure", "Federar mais dados que o necessário", "claims", "Plausível: minimização na Parte A"],
           ["D · Denial of Service", "Bloquear contas alheias", "login", "Testada: C7"],
           ["E · Elevation", "Forjar token sem assinatura", "access token", "Testada: C1 (alg none)"],
         ],
       })}
-      ${Highlight({ children: "Autenticidade e integridade no JWT (C1); confidencialidade e LGPD nos claims; disponibilidade no bloqueio (C7); não repúdio nos eventos." })}
+      ${Highlight({ children: "Autenticidade e integridade no JWT (C1); confidencialidade e LGPD nos claims; disponibilidade no bloqueio (C7); rastreabilidade nos eventos." })}
     </div>`,
 });

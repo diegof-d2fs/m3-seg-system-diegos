@@ -1,0 +1,4 @@
+# 30/11/2026 10:19:05 (UTC-03)
+redirect URIs do cliente-teste temporariamente = ['*']
+code entregue em: http://evil.localhost:6666/callback?state=evil&session_state=754OKoYk13LPwIDbM-fnou3H&iss=http%3A%2F%2Fbroker.localhost%3A8080%2Frealms%2Fportal&code=a6f5…
+redirect URI exata restaurada: http://localhost:9999/callback

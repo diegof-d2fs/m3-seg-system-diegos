@@ -23,7 +23,7 @@ export default () => SlideLayout({
           ${Metric({ value: "pwd", label: "ana · fator único", accent: "violet" })}
           ${Metric({ value: "pwd+otp", label: "carla · dois fatores", accent: "turquoise" })}
         </div>
-        ${Highlight({ children: "O recurso distingue login com e sem MFA pelo <strong>acr_origem</strong>. Relação direta com os níveis <strong>AAL</strong> do NIST SP 800-63-4." })}
+        ${Highlight({ children: "O recurso distingue login com e sem MFA pelo <strong>acr_origem</strong>. Os valores locais não comprovam conformidade com os níveis <strong>AAL</strong> do NIST." })}
         <p class="slide-caption">A MFA nasce na origem; o sinal precisa ser transportado de forma explícita até o token que o recurso consome.</p>
       </div>
     </div>`,

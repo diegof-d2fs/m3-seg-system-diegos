@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Federação de Credenciais com Keycloak — Trabalho 3</title>
+  <meta name="description" content="Apresentação do Trabalho 3 de Segurança de Sistemas Computacionais (UNIVALI, 2026/2): federação de credenciais com Keycloak, OAuth 2.0 e OpenID Connect, PKCE, JWT, ataques e MFA.">
+  <meta property="og:title" content="Federação de Credenciais com Keycloak">
+  <meta property="og:description" content="Trabalho 3 · OAuth 2.0 / OIDC · PKCE · JWT · MFA · UNIVALI 2026/2.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://diegof-d2fs.github.io/m3-seg-system-diegos/">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://diegof-d2fs.github.io/m3-seg-system-diegos/">
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css?v=1">
+  <script type="module" src="js/presenter.js?v=1"></script>
+</head>
+<body>
+  <main class="slide-viewport" id="viewport"><div class="slide-stage" id="stage"></div></main>
+  <div class="chrome" id="chrome">
+    <button class="chrome-btn" id="btn-toc" aria-expanded="false" aria-controls="toc">Sumário (S)</button>
+    <div class="chrome-right">
+      <button class="chrome-btn" id="btn-fs">Fullscreen (F)</button>
+      <button class="chrome-btn" id="btn-prev" aria-label="Slide anterior">←</button>
+      <span class="chrome-counter" id="counter">1 / 1</span>
+      <button class="chrome-btn" id="btn-next" aria-label="Próximo slide">→</button>
+    </div>
+  </div>
+  <nav class="toc" id="toc" aria-label="Sumário dos slides" hidden></nav>
+  <div class="progress" aria-hidden="true"><div class="progress-fill" id="progress"></div></div>
+  <div class="sr-only" aria-live="polite" id="live"></div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada" hidden>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Fechar imagem ampliada (Esc)">×</button>
+    <div class="lightbox-frame" id="lightbox-frame"></div>
+  </div>
+  <noscript>Esta apresentação precisa de JavaScript para ser exibida.</noscript>
+</body>
+</html>

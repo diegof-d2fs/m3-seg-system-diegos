@@ -1,0 +1,8 @@
+# 30/11/2026 08:33:55 (UTC-03)
+$ eval "$($LAB pkce)"
+$ curl -s -u "$CLIENTE:$SEGREDO" -d scope=openid -d "code_challenge=$CHALLENGE" -d code_challenge_method=S256 $BROKER/auth/device > device.json
+$ cat device.json
+{"device_code":"Qxn2…","user_code":"NDRH-JSUJ","verification_uri":"http://broker.localhost:8080/realms/portal/device","verification_uri_complete":"http://broker.localhost:8080/realms/portal/device?user_code=NDRH…","expires_in":600,"interval":5}
+$ DEVICE_CODE=$($LAB campo device_code < device.json)
+$ curl -s -u "$CLIENTE:$SEGREDO" -d grant_type=urn:ietf:params:oauth:grant-type:device_code -d "device_code=$DEVICE_CODE" -d "code_verifier=$VERIFIER" $BROKER/token
+{"error":"authorization_pending","error_description":"The authorization request is still pending"}

@@ -1,0 +1,26 @@
+# 30/11/2026 08:33:54 (UTC-03)
+$ curl -s -H "Authorization: Bearer $AT" $BROKER/userinfo
+{"sub":"ab2aa019-a0df-4f64-8722-1c12dc1b39a6","identity_provider":"univali","email_verified":false,"matricula":"2026001","name":"Ana Aluna","preferred_username":"ana","given_name":"Ana","family_name":"Aluna","email":"ana@univali.lab"}
+$ curl -s -u "$API:$SEGREDO_API" -d "token=$AT" $BROKER/token/introspect | $JSON active client_id username aud realm_access matricula identity_provider exp iat token_type
+{
+  "active": true,
+  "client_id": "cliente-teste",
+  "username": "ana",
+  "aud": [
+    "api-notas",
+    "account"
+  ],
+  "realm_access": {
+    "roles": [
+      "offline_access",
+      "default-roles-portal",
+      "usuario",
+      "uma_authorization"
+    ]
+  },
+  "matricula": "2026001",
+  "identity_provider": "univali",
+  "exp": 1796038716,
+  "iat": 1796038416,
+  "token_type": "Bearer"
+}

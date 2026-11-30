@@ -1,0 +1,65 @@
+[
+ {
+  "t": 1796038435.8090725,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/device?user_code=NDRH…",
+  "status": 302,
+  "location": "http://broker.localhost:8080/realms/portal/login-actions/authenticate?client_id=cliente-teste&tab_id=BYU7SeR0_lQ&client_data=e30"
+ },
+ {
+  "t": 1796038435.8221195,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/login-actions/authenticate?client_id=cliente-teste&tab_id=BYU7SeR0_lQ&client_data=e30",
+  "status": 200,
+  "location": ""
+ },
+ {
+  "t": 1796038436.2553518,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/broker/univali/login?client_id=cliente-teste&tab_id=BYU7SeR0_lQ&client_data=e30&session_code=zRPm…",
+  "status": 303,
+  "location": "http://idp.localhost:8081/realms/univali/protocol/openid-connect/auth?scope=openid+profile+email&state=mlbzqPfEiNZ6ZLxfAmDKw9o4dXhFBSCb5ggO9T--jCo.BYU7SeR0_lQ.c57KB_clSPGm959BgaSYLg.e30&response_type=code&client_id=portal-broker&redirect_uri=http%3A%2F%2Fbroker.localhost%3A8080%2Frealms%2Fportal%2Fbroker%2Funivali%2Fendpoint&code_challenge=abMVU1E0lFCQJsVsy5M_VTXoBL47bUvr8z3xP4zv27g&code_challenge_method=S256&nonce=4YRjLjWhWDh6xXDw7WiDGw"
+ },
+ {
+  "t": 1796038436.26056,
+  "metodo": "GET",
+  "url": "http://idp.localhost:8081/realms/univali/protocol/openid-connect/auth?scope=openid+profile+email&state=mlbzqPfEiNZ6ZLxfAmDKw9o4dXhFBSCb5ggO9T--jCo.BYU7SeR0_lQ.c57KB_clSPGm959BgaSYLg.e30&response_type=code&client_id=portal-broker&redirect_uri=http%3A%2F%2Fbroker.localhost%3A8080%2Frealms%2Fportal%2Fbroker%2Funivali%2Fendpoint&code_challenge=abMVU1E0lFCQJsVsy5M_VTXoBL47bUvr8z3xP4zv27g&code_challenge_method=S256&nonce=4YRjLjWhWDh6xXDw7WiDGw",
+  "status": 200,
+  "location": ""
+ },
+ {
+  "t": 1796038436.7340178,
+  "metodo": "POST",
+  "url": "http://idp.localhost:8081/realms/univali/login-actions/authenticate?session_code=yVcE…&execution=01bf1cd5-291e-42a4-9812-6166db1bbb9f&client_id=portal-broker&tab_id=uE_qoP4ZZ94&client_data=eyJydSI6Imh0dHA6Ly9icm9rZXIubG9jYWxob3N0OjgwODAvcmVhbG1zL3BvcnRhbC9icm9rZXIvdW5pdmFsaS9lbmRwb2ludCIsInJ0IjoiY29kZSIsInN0IjoibWxienFQZkVpTlo2Wkx4ZkFtREt3OW80ZFhoRkJTQ2I1Z2dPOVQtLWpDby5CWVU3U2VSMF9sUS5jNTdLQl9jbFNQR205NTlCZ2FTWUxnLmUzMCJ9",
+  "status": 302,
+  "location": "http://broker.localhost:8080/realms/portal/broker/univali/endpoint?state=mlbzqPfEiNZ6ZLxfAmDKw9o4dXhFBSCb5ggO9T--jCo.BYU7SeR0_lQ.c57KB_clSPGm959BgaSYLg.e30&session_state=02T6p4AMBqaOs2wlqw9Enk6o&iss=http%3A%2F%2Fidp.localhost%3A8081%2Frealms%2Funivali&code=9578…"
+ },
+ {
+  "t": 1796038436.8089147,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/broker/univali/endpoint?state=mlbzqPfEiNZ6ZLxfAmDKw9o4dXhFBSCb5ggO9T--jCo.BYU7SeR0_lQ.c57KB_clSPGm959BgaSYLg.e30&session_state=02T6p4AMBqaOs2wlqw9Enk6o&iss=http%3A%2F%2Fidp.localhost%3A8081%2Frealms%2Funivali&code=9578…",
+  "status": 302,
+  "location": "http://broker.localhost:8080/realms/portal/login-actions/required-action?execution=OAUTH_GRANT&client_id=cliente-teste&tab_id=BYU7SeR0_lQ&client_data=e30"
+ },
+ {
+  "t": 1796038436.8385148,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/login-actions/required-action?execution=OAUTH_GRANT&client_id=cliente-teste&tab_id=BYU7SeR0_lQ&client_data=e30",
+  "status": 200,
+  "location": ""
+ },
+ {
+  "t": 1796038437.2833285,
+  "metodo": "POST",
+  "url": "http://broker.localhost:8080/realms/portal/login-actions/consent?client_id=cliente-teste&tab_id=BYU7SeR0_lQ&client_data=e30",
+  "status": 302,
+  "location": "http://broker.localhost:8080/realms/portal/device/status"
+ },
+ {
+  "t": 1796038437.3434262,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/device/status",
+  "status": 200,
+  "location": ""
+ }
+]

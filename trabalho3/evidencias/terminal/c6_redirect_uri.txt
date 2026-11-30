@@ -1,0 +1,5 @@
+# 30/11/2026 08:35:57 (UTC-03)
+$ echo "redirect_uri nao cadastrada (evil.localhost:6666):"
+redirect_uri nao cadastrada (evil.localhost:6666):
+$ curl -s -o /dev/null -w "status da tela de erro: %{http_code}\n" "$BROKER/auth?client_id=$CLIENTE&response_type=code&scope=openid&redirect_uri=http://evil.localhost:6666/callback&state=evil&code_challenge=LQScqgcBUZ47L0SZkUDrOOJL2MLDeVtREdwDeNkPbzM&code_challenge_method=S256"
+status da tela de erro: 400

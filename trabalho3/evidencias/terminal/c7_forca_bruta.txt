@@ -1,0 +1,36 @@
+# 30/11/2026 08:37:03 (UTC-03)
+$ echo "6 senhas erradas seguidas:"
+6 senhas erradas seguidas:
+$ for s in a1 b2 c3 d4 e5 f6; do printf "tentativa %s -> " "$s"; curl -s -d client_id=teste-senha -d grant_type=password -d username=bruno -d "password=$s" $IDP/token | $JSON error error_description; done
+tentativa a1 -> {
+  "error": "invalid_grant",
+  "error_description": "Invalid user credentials"
+}
+tentativa b2 -> {
+  "error": "invalid_grant",
+  "error_description": "Invalid user credentials"
+}
+tentativa c3 -> {
+  "error": "invalid_grant",
+  "error_description": "Invalid user credentials"
+}
+tentativa d4 -> {
+  "error": "invalid_grant",
+  "error_description": "Invalid user credentials"
+}
+tentativa e5 -> {
+  "error": "invalid_grant",
+  "error_description": "Invalid user credentials"
+}
+tentativa f6 -> {
+  "error": "invalid_grant",
+  "error_description": "Invalid user credentials"
+}
+$ echo "agora a senha CORRETA do bruno:"
+agora a senha CORRETA do bruno:
+$ curl -s -d client_id=teste-senha -d grant_type=password -d username=bruno -d "password=$SENHA_CORRETA_BRUNO" $IDP/token | $JSON error error_description access_token
+{
+  "error": "invalid_grant",
+  "error_description": "Invalid user credentials",
+  "access_token": "(ausente)"
+}

@@ -1,0 +1,12 @@
+# 30/11/2026 08:35:53 (UTC-03)
+$ echo "aud do token emitido sem o mapper:"
+aud do token emitido sem o mapper:
+$ $LAB decodificar "$AT_SEM_AUD" | grep -A3 '"aud"'
+  "aud": "account",
+  "sub": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "typ": "Bearer",
+  "azp": "cliente-teste",
+$ echo -n "introspeccao pelo api-notas: "; curl -s -u "$API:$SEGREDO_API" -d "token=$AT_SEM_AUD" $BROKER/token/introspect | $JSON active
+introspeccao pelo api-notas: {
+  "active": false
+}

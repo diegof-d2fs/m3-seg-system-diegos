@@ -1,0 +1,20 @@
+# 30/11/2026 08:35:45 (UTC-03)
+$ FALSO=$($LAB adulterar "$AT" '{"realm_access":{"roles":["gestor"]}}')
+$ NONE=$($LAB forjar-none "$AT" '{"realm_access":{"roles":["gestor"]}}')
+$ $LAB decodificar "$FALSO" | grep -A3 realm_access
+  "realm_access": {
+    "roles": [
+      "gestor"
+    ]
+$ curl -s -o /dev/null -w "userinfo FALSO (assinatura adulterada): %{http_code}\n" -H "Authorization: Bearer $FALSO" $BROKER/userinfo
+userinfo FALSO (assinatura adulterada): 401
+$ curl -s -o /dev/null -w "userinfo NONE (alg:none): %{http_code}\n" -H "Authorization: Bearer $NONE" $BROKER/userinfo
+userinfo NONE (alg:none): 401
+$ echo -n "introspeccao FALSO: "; curl -s -u "$API:$SEGREDO_API" -d "token=$FALSO" $BROKER/token/introspect | $JSON active
+introspeccao FALSO: {
+  "active": false
+}
+$ echo -n "introspeccao NONE: "; curl -s -u "$API:$SEGREDO_API" -d "token=$NONE" $BROKER/token/introspect | $JSON active
+introspeccao NONE: {
+  "active": false
+}

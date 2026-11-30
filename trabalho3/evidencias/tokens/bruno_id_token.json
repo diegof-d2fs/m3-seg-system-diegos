@@ -1,0 +1,29 @@
+{
+  "cabecalho": {
+    "alg": "RS256",
+    "typ": "JWT",
+    "kid": "TxOiK1mtXiEkeNaeL_ht_HY7FBZlOngDKw_Edllt_iM"
+  },
+  "payload": {
+    "exp": 1796038718,
+    "iat": 1796038418,
+    "auth_time": 1796038418,
+    "jti": "c9077ad0-a39c-cdbd-64c2-87bfdd2ddac8",
+    "iss": "http://broker.localhost:8080/realms/portal",
+    "aud": "cliente-teste",
+    "sub": "223b5407-654c-4e32-9695-8c7ec61758f5",
+    "typ": "ID",
+    "azp": "cliente-teste",
+    "sid": "8HH4JqqH27e7yHKFA5EvpVbj",
+    "at_hash": "Xq274-jN2iJVl7lqRnnr4Q",
+    "acr": "1",
+    "identity_provider": "univali",
+    "email_verified": false,
+    "matricula": "2026002",
+    "name": "Bruno Bolsista",
+    "preferred_username": "bruno",
+    "given_name": "Bruno",
+    "family_name": "Bolsista",
+    "email": "bruno@univali.lab"
+  }
+}

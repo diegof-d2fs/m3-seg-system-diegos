@@ -1,0 +1,84 @@
+# 30/11/2026 08:33:38 (UTC-03)
+$ CODE='c42c…'
+$ curl -s -u "$CLIENTE:$SEGREDO" -d grant_type=authorization_code -d "code=$CODE" -d "redirect_uri=$REDIRECT" -d "code_verifier=$VERIFIER" $BROKER/token > tokens.json
+$ AT=$($LAB campo access_token < tokens.json)
+$ RT=$($LAB campo refresh_token < tokens.json)
+$ IDT=$($LAB campo id_token < tokens.json)
+$ $LAB decodificar "$AT"
+CABECALHO: {
+  "alg": "RS256",
+  "typ": "JWT",
+  "kid": "TxOiK1mtXiEkeNaeL_ht_HY7FBZlOngDKw_Edllt_iM"
+}
+PAYLOAD: {
+  "exp": 1796038718,
+  "iat": 1796038418,
+  "auth_time": 1796038418,
+  "jti": "onrtac:6e111d8f-8648-934f-c0cb-f3d11befca84",
+  "iss": "http://broker.localhost:8080/realms/portal",
+  "aud": [
+    "api-notas",
+    "account"
+  ],
+  "sub": "223b5407-654c-4e32-9695-8c7ec61758f5",
+  "typ": "Bearer",
+  "azp": "cliente-teste",
+  "sid": "8HH4JqqH27e7yHKFA5EvpVbj",
+  "acr": "1",
+  "realm_access": {
+    "roles": [
+      "offline_access",
+      "default-roles-portal",
+      "usuario",
+      "uma_authorization"
+    ]
+  },
+  "resource_access": {
+    "account": {
+      "roles": [
+        "manage-account",
+        "manage-account-links",
+        "view-profile"
+      ]
+    }
+  },
+  "scope": "openid email profile",
+  "identity_provider": "univali",
+  "email_verified": false,
+  "matricula": "2026002",
+  "name": "Bruno Bolsista",
+  "preferred_username": "bruno",
+  "given_name": "Bruno",
+  "family_name": "Bolsista",
+  "email": "bruno@univali.lab"
+}
+(decodificar NAO e validar: a assinatura nao foi verificada)
+$ $LAB decodificar "$IDT"
+CABECALHO: {
+  "alg": "RS256",
+  "typ": "JWT",
+  "kid": "TxOiK1mtXiEkeNaeL_ht_HY7FBZlOngDKw_Edllt_iM"
+}
+PAYLOAD: {
+  "exp": 1796038718,
+  "iat": 1796038418,
+  "auth_time": 1796038418,
+  "jti": "c9077ad0-a39c-cdbd-64c2-87bfdd2ddac8",
+  "iss": "http://broker.localhost:8080/realms/portal",
+  "aud": "cliente-teste",
+  "sub": "223b5407-654c-4e32-9695-8c7ec61758f5",
+  "typ": "ID",
+  "azp": "cliente-teste",
+  "sid": "8HH4JqqH27e7yHKFA5EvpVbj",
+  "at_hash": "Xq274-jN2iJVl7lqRnnr4Q",
+  "acr": "1",
+  "identity_provider": "univali",
+  "email_verified": false,
+  "matricula": "2026002",
+  "name": "Bruno Bolsista",
+  "preferred_username": "bruno",
+  "given_name": "Bruno",
+  "family_name": "Bolsista",
+  "email": "bruno@univali.lab"
+}
+(decodificar NAO e validar: a assinatura nao foi verificada)

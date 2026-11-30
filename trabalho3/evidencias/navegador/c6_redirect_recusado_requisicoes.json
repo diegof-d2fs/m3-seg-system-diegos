@@ -1,0 +1,9 @@
+[
+ {
+  "t": 1796038556.6839676,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/protocol/openid-connect/auth?client_id=cliente-teste&response_type=code&scope=openid&redirect_uri=http://evil.localhost:6666/callback&state=evil&code_challenge=LQScqgcBUZ47L0SZkUDrOOJL2MLDeVtREdwDeNkPbzM&code_challenge_method=S256",
+  "status": 400,
+  "location": ""
+ }
+]

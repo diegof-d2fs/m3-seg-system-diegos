@@ -1,0 +1,157 @@
+[
+ {
+  "time": 1796039471581,
+  "operation": "UPDATE",
+  "resource": "identity-provider/instances/univali"
+ },
+ {
+  "time": 1796039471522,
+  "operation": "DELETE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/d7848728-91c9-40cc-8172-81de3b62ac62"
+ },
+ {
+  "time": 1796039471501,
+  "operation": "DELETE",
+  "resource": "identity-provider/instances/univali/mappers/47e02280-cd15-4dc0-aa83-629d0a09aa9b"
+ },
+ {
+  "time": 1796039302366,
+  "operation": "UPDATE",
+  "resource": "identity-provider/instances/univali"
+ },
+ {
+  "time": 1796038924544,
+  "operation": "CREATE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/d7848728-91c9-40cc-8172-81de3b62ac62"
+ },
+ {
+  "time": 1796038924531,
+  "operation": "CREATE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/1a2539f3-cd00-4154-820d-721d7755ced3"
+ },
+ {
+  "time": 1796038924508,
+  "operation": "CREATE",
+  "resource": "identity-provider/instances/univali/mappers/47e02280-cd15-4dc0-aa83-629d0a09aa9b"
+ },
+ {
+  "time": 1796038924501,
+  "operation": "CREATE",
+  "resource": "identity-provider/instances/univali/mappers/96250e8a-9735-4619-ba89-5b207bc1fee7"
+ },
+ {
+  "time": 1796038924050,
+  "operation": "DELETE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/87fa99c2-29c6-4289-a4d5-7937b55dcbc0"
+ },
+ {
+  "time": 1796038924042,
+  "operation": "DELETE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/c7e6c5ba-22c5-4151-8145-dff025d75d61"
+ },
+ {
+  "time": 1796038924023,
+  "operation": "DELETE",
+  "resource": "identity-provider/instances/univali/mappers/eab9a63e-e7ec-436e-9abd-2517fa678d5a"
+ },
+ {
+  "time": 1796038924015,
+  "operation": "DELETE",
+  "resource": "identity-provider/instances/univali/mappers/39e50800-c099-4c32-a00c-a2a60ae87f63"
+ },
+ {
+  "time": 1796038751863,
+  "operation": "CREATE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/87fa99c2-29c6-4289-a4d5-7937b55dcbc0"
+ },
+ {
+  "time": 1796038751850,
+  "operation": "CREATE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/c7e6c5ba-22c5-4151-8145-dff025d75d61"
+ },
+ {
+  "time": 1796038751824,
+  "operation": "CREATE",
+  "resource": "identity-provider/instances/univali/mappers/39e50800-c099-4c32-a00c-a2a60ae87f63"
+ },
+ {
+  "time": 1796038751814,
+  "operation": "CREATE",
+  "resource": "identity-provider/instances/univali/mappers/eab9a63e-e7ec-436e-9abd-2517fa678d5a"
+ },
+ {
+  "time": 1796038553456,
+  "operation": "CREATE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/ca81122d-4256-4d9e-843c-e1dc9a2dac0c"
+ },
+ {
+  "time": 1796038550665,
+  "operation": "DELETE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/972ca2ed-61c3-49e3-8417-d26f92bb54d3"
+ },
+ {
+  "time": 1796038183424,
+  "operation": "CREATE",
+  "resource": "clients/3b51ddea-297b-4a76-bbfd-47d443c02abe"
+ },
+ {
+  "time": 1796038183399,
+  "operation": "CREATE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/8cfd5e67-8f93-4de5-b042-f0d8b52ff401"
+ },
+ {
+  "time": 1796038183381,
+  "operation": "CREATE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/972ca2ed-61c3-49e3-8417-d26f92bb54d3"
+ },
+ {
+  "time": 1796038183366,
+  "operation": "CREATE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e/protocol-mappers/models/86067ecb-7023-4ffe-adf2-6bd228f03bb2"
+ },
+ {
+  "time": 1796038183302,
+  "operation": "CREATE",
+  "resource": "clients/739eca07-f725-48f1-a6f7-9f4181a4982e"
+ },
+ {
+  "time": 1796038183225,
+  "operation": "CREATE",
+  "resource": "identity-provider/instances/univali/mappers/cfb1a8cb-894e-44dd-a66a-cc5abbf640eb"
+ },
+ {
+  "time": 1796038183207,
+  "operation": "CREATE",
+  "resource": "identity-provider/instances/univali/mappers/db884115-06bb-47e5-96a8-2bc6e125d10e"
+ },
+ {
+  "time": 1796038183195,
+  "operation": "CREATE",
+  "resource": "identity-provider/instances/univali/mappers/1817aba3-8433-4f93-811c-62ab6f5e9129"
+ },
+ {
+  "time": 1796038183162,
+  "operation": "CREATE",
+  "resource": "identity-provider/instances/univali"
+ },
+ {
+  "time": 1796038182996,
+  "operation": "CREATE",
+  "resource": "roles-by-id/c16cfa75-7ca6-4105-a609-b833d6d23227/composites"
+ },
+ {
+  "time": 1796038182950,
+  "operation": "CREATE",
+  "resource": "roles/gestor"
+ },
+ {
+  "time": 1796038182929,
+  "operation": "CREATE",
+  "resource": "roles/usuario"
+ },
+ {
+  "time": 1796038182877,
+  "operation": "UPDATE",
+  "resource": "events/config"
+ }
+]

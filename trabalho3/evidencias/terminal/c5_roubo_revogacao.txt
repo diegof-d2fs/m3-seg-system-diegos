@@ -1,0 +1,26 @@
+# 30/11/2026 08:36:21 (UTC-03)
+$ echo "1) token copiado para outra sessao do shell, sem nenhum cookie/credencial (bearer token):"
+1) token copiado para outra sessao do shell, sem nenhum cookie/credencial (bearer token):
+$ (unset SEGREDO SEGREDO_API; curl -s -o /dev/null -w "userinfo (so o token, nova sessao): %{http_code}\n" -H "Authorization: Bearer $AT" $BROKER/userinfo)
+userinfo (so o token, nova sessao): 200
+$ echo -n "introspeccao antes do logout: "; curl -s -u "$API:$SEGREDO_API" -d "token=$AT" $BROKER/token/introspect | $JSON active
+introspeccao antes do logout: {
+  "active": true
+}
+$ echo "2) logout back-channel (encerra a sessao):"
+2) logout back-channel (encerra a sessao):
+$ curl -s -o /dev/null -w "logout: %{http_code}\n" -u "$CLIENTE:$SEGREDO" -d "refresh_token=$RT" $BROKER/logout
+logout: 204
+$ echo "3) depois do logout:"
+3) depois do logout:
+$ echo -n "introspeccao: "; curl -s -u "$API:$SEGREDO_API" -d "token=$AT" $BROKER/token/introspect | $JSON active
+introspeccao: {
+  "active": false
+}
+$ curl -s -o /dev/null -w "userinfo: %{http_code}\n" -H "Authorization: Bearer $AT" $BROKER/userinfo
+userinfo: 401
+$ echo -n "refresh: "; curl -s -u "$CLIENTE:$SEGREDO" -d grant_type=refresh_token -d "refresh_token=$RT" $BROKER/token | $JSON error error_description
+refresh: {
+  "error": "invalid_grant",
+  "error_description": "Session not active"
+}

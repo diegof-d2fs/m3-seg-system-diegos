@@ -1,0 +1,17 @@
+# 30/11/2026 08:33:54 (UTC-03)
+$ curl -s -u "$CLIENTE:$SEGREDO" -d grant_type=refresh_token -d "refresh_token=$RT" $BROKER/token > renovado.json
+$ $JSON token_type expires_in refresh_expires_in scope < renovado.json
+{
+  "token_type": "Bearer",
+  "expires_in": 300,
+  "refresh_expires_in": 1800,
+  "scope": "openid email profile"
+}
+$ $LAB decodificar "$($LAB campo access_token < renovado.json)" | grep -E '"(iat|exp|sid|session_state)"'
+  "exp": 1796038734,
+  "iat": 1796038434,
+  "sid": "tIHjevwKvwfizSjGvVDzlkNo",
+$ $LAB decodificar "$AT" | grep -E '"(iat|exp|sid|session_state)"'
+  "exp": 1796038716,
+  "iat": 1796038416,
+  "sid": "tIHjevwKvwfizSjGvVDzlkNo",

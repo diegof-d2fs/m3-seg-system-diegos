@@ -1,0 +1,522 @@
+[
+ {
+  "time": 1796039493236,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039492884,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039490990,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039490621,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039474698,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039403243,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039402863,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039401002,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039400635,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039391779,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039343278,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039342895,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039341013,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039340632,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039312937,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039193306,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039192910,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039191020,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039190630,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039177848,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039135509,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039135087,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039133270,
+  "type": "CODE_TO_TOKEN_ERROR",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039127121,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039062043,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039061659,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796039059805,
+  "type": "CODE_TO_TOKEN_ERROR",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039053642,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038938132,
+  "type": "CODE_TO_TOKEN_ERROR",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038931841,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038831560,
+  "type": "IDENTITY_PROVIDER_LOGIN_ERROR",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038581516,
+  "type": "LOGOUT",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038580706,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038580171,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038557145,
+  "type": "LOGIN_ERROR",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038556688,
+  "type": "LOGIN_ERROR",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038555983,
+  "type": "LOGOUT",
+  "client": "cliente-teste",
+  "user": "223b5407-654c-4e32-9695-8c7ec61758f5",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038555413,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "223b5407-654c-4e32-9695-8c7ec61758f5",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038555017,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "223b5407-654c-4e32-9695-8c7ec61758f5",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038552505,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038552108,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038550348,
+  "type": "CODE_TO_TOKEN_ERROR",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038550272,
+  "type": "CODE_TO_TOKEN_ERROR",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038549879,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038548175,
+  "type": "CODE_TO_TOKEN_ERROR",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038547919,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038547452,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038443811,
+  "type": "OAUTH2_DEVICE_CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "223b5407-654c-4e32-9695-8c7ec61758f5",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038437336,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "223b5407-654c-4e32-9695-8c7ec61758f5",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038435816,
+  "type": "OAUTH2_DEVICE_VERIFY_USER_CODE",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038421152,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038420749,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038420743,
+  "type": "REGISTER",
+  "client": "cliente-teste",
+  "user": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038420729,
+  "type": "IDENTITY_PROVIDER_FIRST_LOGIN",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038418623,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "223b5407-654c-4e32-9695-8c7ec61758f5",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038418236,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "223b5407-654c-4e32-9695-8c7ec61758f5",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038418231,
+  "type": "REGISTER",
+  "client": "cliente-teste",
+  "user": "223b5407-654c-4e32-9695-8c7ec61758f5",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038418217,
+  "type": "IDENTITY_PROVIDER_FIRST_LOGIN",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038416146,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038415740,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038385246,
+  "type": "CODE_TO_TOKEN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038384908,
+  "type": "LOGIN",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038384899,
+  "type": "REGISTER",
+  "client": "cliente-teste",
+  "user": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038384884,
+  "type": "IDENTITY_PROVIDER_FIRST_LOGIN",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": "univali"
+ },
+ {
+  "time": 1796038363289,
+  "type": "LOGIN_ERROR",
+  "client": "cliente-teste",
+  "user": null,
+  "ip": "172.27.0.1",
+  "idp": null
+ }
+]

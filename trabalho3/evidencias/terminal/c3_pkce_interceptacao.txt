@@ -1,0 +1,15 @@
+# 30/11/2026 08:35:50 (UTC-03)
+$ echo "(a) code_verifier diferente do usado no code_challenge:"
+(a) code_verifier diferente do usado no code_challenge:
+$ curl -s -u "$CLIENTE:$SEGREDO" -d grant_type=authorization_code -d "code=$CODE3" -d "redirect_uri=$REDIRECT" -d "code_verifier=veri…" $BROKER/token | $JSON error error_description
+{
+  "error": "invalid_grant",
+  "error_description": "PKCE verification failed: Code mismatch"
+}
+$ echo "(b) sem code_verifier:"
+(b) sem code_verifier:
+$ curl -s -u "$CLIENTE:$SEGREDO" -d grant_type=authorization_code -d "code=$CODE3" -d "redirect_uri=$REDIRECT" $BROKER/token | $JSON error error_description
+{
+  "error": "invalid_grant",
+  "error_description": "Code not valid"
+}

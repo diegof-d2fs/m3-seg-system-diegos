@@ -1,0 +1,14 @@
+# 30/11/2026 08:34:03 (UTC-03)
+$ curl -s -u "$CLIENTE:$SEGREDO" -d grant_type=urn:ietf:params:oauth:grant-type:device_code -d "device_code=$DEVICE_CODE" -d "code_verifier=$VERIFIER" $BROKER/token > device_tokens.json
+$ $JSON token_type expires_in scope < device_tokens.json
+{
+  "token_type": "Bearer",
+  "expires_in": 300,
+  "scope": "openid email profile"
+}
+$ $LAB decodificar "$($LAB campo access_token < device_tokens.json)" | grep -E '"(azp|preferred_username|identity_provider|matricula|aud)"'
+  "aud": [
+  "azp": "cliente-teste",
+  "identity_provider": "univali",
+  "matricula": "2026002",
+  "preferred_username": "bruno",

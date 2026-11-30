@@ -1,0 +1,29 @@
+{
+  "cabecalho": {
+    "alg": "RS256",
+    "typ": "JWT",
+    "kid": "TxOiK1mtXiEkeNaeL_ht_HY7FBZlOngDKw_Edllt_iM"
+  },
+  "payload": {
+    "exp": 1796038716,
+    "iat": 1796038416,
+    "auth_time": 1796038415,
+    "jti": "2a0df058-6d90-72e7-11a5-02d521b462c1",
+    "iss": "http://broker.localhost:8080/realms/portal",
+    "aud": "cliente-teste",
+    "sub": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+    "typ": "ID",
+    "azp": "cliente-teste",
+    "sid": "tIHjevwKvwfizSjGvVDzlkNo",
+    "at_hash": "0JjiXr5I_o-Wfv2dofzBUg",
+    "acr": "1",
+    "identity_provider": "univali",
+    "email_verified": false,
+    "matricula": "2026001",
+    "name": "Ana Aluna",
+    "preferred_username": "ana",
+    "given_name": "Ana",
+    "family_name": "Aluna",
+    "email": "ana@univali.lab"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "ana": {
+    "vinculo": "discente",
+    "acr": "1",
+    "acr_origem": "1"
+  },
+  "carla": {
+    "vinculo": "docente",
+    "acr": "1",
+    "acr_origem": "2"
+  }
+}

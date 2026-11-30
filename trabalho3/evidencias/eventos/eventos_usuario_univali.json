@@ -1,0 +1,1186 @@
+[
+ {
+  "time": 1796039492873,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039492860,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039490608,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039490595,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039476725,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039474679,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039474662,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039474658,
+  "type": "UPDATE_TOTP",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039474658,
+  "type": "UPDATE_CREDENTIAL",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039402851,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039402838,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039400616,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039400600,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039393845,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039391766,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039391750,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039391746,
+  "type": "UPDATE_TOTP",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039391746,
+  "type": "UPDATE_CREDENTIAL",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039342883,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039342870,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039340617,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039340603,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039314980,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039312919,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039312901,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039312897,
+  "type": "UPDATE_TOTP",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039312897,
+  "type": "UPDATE_CREDENTIAL",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039192899,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039192887,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039190618,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039190604,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039179952,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039177837,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039177821,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039177817,
+  "type": "UPDATE_TOTP",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039177817,
+  "type": "UPDATE_CREDENTIAL",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039135074,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039135059,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039133163,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039133154,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039132683,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039132674,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039132195,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039132186,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039131711,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039131702,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039131228,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039131218,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039130728,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039130718,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039130238,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039129748,
+  "type": "USER_DISABLED_BY_TEMPORARY_LOCKOUT",
+  "client": null,
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039129738,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039129218,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039127108,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039127091,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039127087,
+  "type": "UPDATE_TOTP",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039127087,
+  "type": "UPDATE_CREDENTIAL",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039061643,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039061627,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039059699,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039059689,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039059167,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039059156,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039058666,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039058656,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039058189,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039058176,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039057698,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039057689,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039057199,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039057188,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039056720,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039056268,
+  "type": "USER_DISABLED_BY_TEMPORARY_LOCKOUT",
+  "client": null,
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039056257,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039055757,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796039053612,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796039053598,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038957209,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038956693,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038956181,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038955677,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038955177,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038954693,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038954193,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038953693,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038953197,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038952677,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038937991,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038937977,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038937472,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038937461,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038936956,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038936945,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038936452,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038936441,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038935971,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038935961,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038935472,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038935461,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038934977,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038934489,
+  "type": "USER_DISABLED_BY_TEMPORARY_LOCKOUT",
+  "client": null,
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038934477,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038933978,
+  "type": "LOGIN_ERROR",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038931825,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038931804,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038931799,
+  "type": "UPDATE_TOTP",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038931799,
+  "type": "UPDATE_CREDENTIAL",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038831550,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038831525,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038831520,
+  "type": "UPDATE_CREDENTIAL",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038831519,
+  "type": "UPDATE_TOTP",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038623688,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038623597,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038623518,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038623434,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038623348,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038623266,
+  "type": "USER_DISABLED_BY_TEMPORARY_LOCKOUT",
+  "client": null,
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038623264,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038623183,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038589931,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038589849,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038589764,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038589684,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038589586,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038589513,
+  "type": "USER_DISABLED_BY_TEMPORARY_LOCKOUT",
+  "client": null,
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038589510,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038589395,
+  "type": "LOGIN_ERROR",
+  "client": "teste-senha",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038580141,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038580118,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038555001,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038554983,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038552093,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038552078,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038549864,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038549847,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038547435,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038547415,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038436819,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038436802,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038420706,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038420687,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "f343e311-6db1-4174-89f0-fd99ffe029ed",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038418190,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038418169,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "b9ba7fc8-9e9b-448d-a664-966570403f6b",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038415721,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038415703,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.1",
+  "idp": null
+ },
+ {
+  "time": 1796038384798,
+  "type": "CODE_TO_TOKEN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.4",
+  "idp": null
+ },
+ {
+  "time": 1796038384742,
+  "type": "LOGIN",
+  "client": "portal-broker",
+  "user": "5c29e9ed-1087-4549-9300-7276bd2a1f8c",
+  "ip": "172.27.0.1",
+  "idp": null
+ }
+]

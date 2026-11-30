@@ -1,0 +1,4 @@
+# 30/11/2026 08:35:50 (UTC-03)
+$ eval "$($LAB pkce)"
+$ echo "$BROKER/auth?client_id=$CLIENTE&response_type=code&scope=openid%20profile%20email&redirect_uri=$REDIRECT&state=xyz123&code_challenge=$CHALLENGE&code_challenge_method=S256"
+http://broker.localhost:8080/realms/portal/protocol/openid-connect/auth?client_id=cliente-teste&response_type=code&scope=openid%20profile%20email&redirect_uri=http://localhost:9999/callback&state=xyz123&code_challenge=teKOAj0gIASS452-Cg97uDCOnmH5IG2ay76dbLrtlxw&code_challenge_method=S256

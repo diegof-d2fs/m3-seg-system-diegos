@@ -1,0 +1,302 @@
+[
+ {
+  "time": 1796039472461,
+  "operation": "UPDATE",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed"
+ },
+ {
+  "time": 1796039472451,
+  "operation": "ACTION",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed/credentials/8e096af4-4b41-48b7-bc67-4af055da630f"
+ },
+ {
+  "time": 1796039471564,
+  "operation": "DELETE",
+  "resource": "clients/36ef95d1-ac7c-4db9-968e-6a9e0bf9285c/protocol-mappers/models/86a0e689-c5aa-4edf-8a10-8ad5db5d492e"
+ },
+ {
+  "time": 1796039389432,
+  "operation": "UPDATE",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed"
+ },
+ {
+  "time": 1796039389420,
+  "operation": "ACTION",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed/credentials/1b042f4d-631f-496c-a1e6-ee7805b09a0b"
+ },
+ {
+  "time": 1796039388396,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/c6464d31-7156-4749-8e74-c229b657f471/raise-priority"
+ },
+ {
+  "time": 1796039388351,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/c6464d31-7156-4749-8e74-c229b657f471/raise-priority"
+ },
+ {
+  "time": 1796039388322,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/c6464d31-7156-4749-8e74-c229b657f471/raise-priority"
+ },
+ {
+  "time": 1796039388294,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/c6464d31-7156-4749-8e74-c229b657f471/raise-priority"
+ },
+ {
+  "time": 1796039388271,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/c6464d31-7156-4749-8e74-c229b657f471/raise-priority"
+ },
+ {
+  "time": 1796039388249,
+  "operation": "UPDATE",
+  "resource": "authentication/flows/browser-mfa-docentes/executions"
+ },
+ {
+  "time": 1796039388235,
+  "operation": "CREATE",
+  "resource": "authentication/executions/c6464d31-7156-4749-8e74-c229b657f471/config"
+ },
+ {
+  "time": 1796039388213,
+  "operation": "CREATE",
+  "resource": "authentication/flows/browser-mfa-docentes Browser - Conditional 2FA/executions/execution"
+ },
+ {
+  "time": 1796039310674,
+  "operation": "UPDATE",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed"
+ },
+ {
+  "time": 1796039310664,
+  "operation": "ACTION",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed/credentials/9e5d83ba-cb99-4cca-aecf-05e212c73be0"
+ },
+ {
+  "time": 1796039302319,
+  "operation": "DELETE",
+  "resource": "authentication/executions/d01abeab-e08d-4342-bbc1-f830d7b8f4de"
+ },
+ {
+  "time": 1796039273715,
+  "operation": "UPDATE",
+  "resource": "authentication/flows/browser-mfa-docentes/executions"
+ },
+ {
+  "time": 1796039273701,
+  "operation": "CREATE",
+  "resource": "authentication/executions/d01abeab-e08d-4342-bbc1-f830d7b8f4de/config"
+ },
+ {
+  "time": 1796039273662,
+  "operation": "CREATE",
+  "resource": "authentication/flows/browser-mfa-docentes Browser - Conditional 2FA/executions/execution"
+ },
+ {
+  "time": 1796039273641,
+  "operation": "UPDATE",
+  "resource": null
+ },
+ {
+  "time": 1796039175621,
+  "operation": "UPDATE",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed"
+ },
+ {
+  "time": 1796039175618,
+  "operation": "DELETE",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed"
+ },
+ {
+  "time": 1796039175609,
+  "operation": "ACTION",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed/credentials/08d1f7f8-70cb-4228-aad5-14ba142dd627"
+ },
+ {
+  "time": 1796039124924,
+  "operation": "UPDATE",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed"
+ },
+ {
+  "time": 1796039124915,
+  "operation": "ACTION",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed/credentials/bc206083-21c3-45bd-b18b-eb5e0da07e5d"
+ },
+ {
+  "time": 1796039098908,
+  "operation": "DELETE",
+  "resource": "attack-detection/brute-force/users/f343e311-6db1-4174-89f0-fd99ffe029ed"
+ },
+ {
+  "time": 1796039026865,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/297d28ca-0ffd-45a0-bb94-bd8096dca24c/raise-priority"
+ },
+ {
+  "time": 1796039026842,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/297d28ca-0ffd-45a0-bb94-bd8096dca24c/raise-priority"
+ },
+ {
+  "time": 1796039026819,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/297d28ca-0ffd-45a0-bb94-bd8096dca24c/raise-priority"
+ },
+ {
+  "time": 1796039026799,
+  "operation": "UPDATE",
+  "resource": "authentication/flows/browser-mfa-docentes/executions"
+ },
+ {
+  "time": 1796039026778,
+  "operation": "CREATE",
+  "resource": "authentication/flows/browser-mfa-docentes Browser - Conditional 2FA/executions/execution"
+ },
+ {
+  "time": 1796038924464,
+  "operation": "UPDATE",
+  "resource": null
+ },
+ {
+  "time": 1796038924413,
+  "operation": "CREATE",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed/role-mappings/realm"
+ },
+ {
+  "time": 1796038924379,
+  "operation": "UPDATE",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed"
+ },
+ {
+  "time": 1796038924114,
+  "operation": "UPDATE",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed"
+ },
+ {
+  "time": 1796038924104,
+  "operation": "ACTION",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed/credentials/7332474a-8f2b-4101-b5cb-09abb9548329"
+ },
+ {
+  "time": 1796038783541,
+  "operation": "DELETE",
+  "resource": "authentication/executions/71f60656-d7fa-42b4-baad-b5895cfd87ee"
+ },
+ {
+  "time": 1796038774117,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/0cde665b-a318-46d7-a2ab-6d9de896e2ca/raise-priority"
+ },
+ {
+  "time": 1796038774092,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/0cde665b-a318-46d7-a2ab-6d9de896e2ca/raise-priority"
+ },
+ {
+  "time": 1796038774065,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/0cde665b-a318-46d7-a2ab-6d9de896e2ca/raise-priority"
+ },
+ {
+  "time": 1796038774038,
+  "operation": "UPDATE",
+  "resource": "authentication/executions/0cde665b-a318-46d7-a2ab-6d9de896e2ca/raise-priority"
+ },
+ {
+  "time": 1796038751791,
+  "operation": "CREATE",
+  "resource": "clients/36ef95d1-ac7c-4db9-968e-6a9e0bf9285c/protocol-mappers/models/86a0e689-c5aa-4edf-8a10-8ad5db5d492e"
+ },
+ {
+  "time": 1796038751757,
+  "operation": "UPDATE",
+  "resource": null
+ },
+ {
+  "time": 1796038751721,
+  "operation": "CREATE",
+  "resource": "authentication/executions/0cde665b-a318-46d7-a2ab-6d9de896e2ca/config"
+ },
+ {
+  "time": 1796038751700,
+  "operation": "UPDATE",
+  "resource": "authentication/flows/browser-mfa-docentes/executions"
+ },
+ {
+  "time": 1796038751677,
+  "operation": "UPDATE",
+  "resource": "authentication/flows/browser-mfa-docentes/executions"
+ },
+ {
+  "time": 1796038751651,
+  "operation": "DELETE",
+  "resource": "authentication/executions/3b1dc54d-6a5d-47ab-a009-b64b17606b10"
+ },
+ {
+  "time": 1796038751617,
+  "operation": "CREATE",
+  "resource": "authentication/flows/browser-mfa-docentes Browser - Conditional 2FA/executions/execution"
+ },
+ {
+  "time": 1796038751596,
+  "operation": "CREATE",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed/role-mappings/realm"
+ },
+ {
+  "time": 1796038751558,
+  "operation": "CREATE",
+  "resource": "roles/docentes"
+ },
+ {
+  "time": 1796038751539,
+  "operation": "UPDATE",
+  "resource": "users/f343e311-6db1-4174-89f0-fd99ffe029ed"
+ },
+ {
+  "time": 1796038674858,
+  "operation": "CREATE",
+  "resource": "authentication/flows/browser/copy"
+ },
+ {
+  "time": 1796038624013,
+  "operation": "UPDATE",
+  "resource": "clients/cbd4623a-c24a-4bd4-93c0-08ea43625249"
+ },
+ {
+  "time": 1796038623080,
+  "operation": "UPDATE",
+  "resource": null
+ },
+ {
+  "time": 1796038623018,
+  "operation": "UPDATE",
+  "resource": "clients/cbd4623a-c24a-4bd4-93c0-08ea43625249"
+ },
+ {
+  "time": 1796038610176,
+  "operation": "UPDATE",
+  "resource": null
+ },
+ {
+  "time": 1796038609904,
+  "operation": "DELETE",
+  "resource": "attack-detection/brute-force/users/b9ba7fc8-9e9b-448d-a664-966570403f6b"
+ },
+ {
+  "time": 1796038590236,
+  "operation": "UPDATE",
+  "resource": "clients/cbd4623a-c24a-4bd4-93c0-08ea43625249"
+ },
+ {
+  "time": 1796038589291,
+  "operation": "UPDATE",
+  "resource": null
+ },
+ {
+  "time": 1796038589207,
+  "operation": "CREATE",
+  "resource": "clients/cbd4623a-c24a-4bd4-93c0-08ea43625249"
+ }
+]

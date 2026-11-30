@@ -1,0 +1,9 @@
+# 30/11/2026 08:51:33 (UTC-03)
+$ CODE='9b7a…'
+$ curl -s -u "$CLIENTE:$SEGREDO" -d grant_type=authorization_code -d "code=$CODE" -d "redirect_uri=$REDIRECT" -d "code_verifier=$VERIFIER" $BROKER/token > tokens.json
+$ AT=$($LAB campo access_token < tokens.json)
+$ RT=$($LAB campo refresh_token < tokens.json)
+$ IDT=$($LAB campo id_token < tokens.json)
+$ $LAB decodificar "$AT" | grep -E '"(acr|acr_origem)"'
+  "acr": "1",
+  "acr_origem": "1",

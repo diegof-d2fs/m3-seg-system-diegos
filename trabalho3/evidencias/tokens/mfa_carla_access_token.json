@@ -1,0 +1,51 @@
+{
+  "cabecalho": {
+    "alg": "RS256",
+    "typ": "JWT",
+    "kid": "TxOiK1mtXiEkeNaeL_ht_HY7FBZlOngDKw_Edllt_iM"
+  },
+  "payload": {
+    "exp": 1796039790,
+    "iat": 1796039490,
+    "auth_time": 1796039490,
+    "jti": "onrtac:973df4e9-b60a-4601-4b53-f64460d0fdff",
+    "iss": "http://broker.localhost:8080/realms/portal",
+    "aud": [
+      "api-notas",
+      "account"
+    ],
+    "sub": "b600feb4-9b2a-4282-a6b2-e18816638f4b",
+    "typ": "Bearer",
+    "azp": "cliente-teste",
+    "sid": "wGCcvjJQ2dbFS6amP2IhIf98",
+    "acr": "1",
+    "realm_access": {
+      "roles": [
+        "offline_access",
+        "default-roles-portal",
+        "gestor",
+        "usuario",
+        "uma_authorization"
+      ]
+    },
+    "resource_access": {
+      "account": {
+        "roles": [
+          "manage-account",
+          "manage-account-links",
+          "view-profile"
+        ]
+      }
+    },
+    "scope": "openid email profile",
+    "identity_provider": "univali",
+    "email_verified": false,
+    "matricula": "9000001",
+    "name": "Carla Docente",
+    "acr_origem": "2",
+    "preferred_username": "carla",
+    "given_name": "Carla",
+    "family_name": "Docente",
+    "email": "carla@univali.lab"
+  }
+}

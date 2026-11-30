@@ -1,0 +1,58 @@
+[
+ {
+  "t": 1796038419.6725998,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/protocol/openid-connect/auth?client_id=cliente-teste&response_type=code&scope=openid%20profile%20email&redirect_uri=http://localhost:9999/callback&state=xyz123&code_challenge=VMHjS3uQizehlbRaw3fYr41jMJN5-dloaUsUrszTV8Y&code_challenge_method=S256",
+  "status": 200,
+  "location": ""
+ },
+ {
+  "t": 1796038420.1379507,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/broker/univali/login?client_id=cliente-teste&tab_id=C22ab72MoBc&client_data=eyJydSI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTk5OS9jYWxsYmFjayIsInJ0IjoiY29kZSIsInN0IjoieHl6MTIzIn0&session_code=QI1f…",
+  "status": 303,
+  "location": "http://idp.localhost:8081/realms/univali/protocol/openid-connect/auth?scope=openid+profile+email&state=0ezSvuby-7aVEyHV9M37UmxPM0GKoO-yVH_q2YCNdug.C22ab72MoBc.c57KB_clSPGm959BgaSYLg.eyJydSI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTk5OS9jYWxsYmFjayIsInJ0IjoiY29kZSIsInN0IjoieHl6MTIzIn0&response_type=code&client_id=portal-broker&redirect_uri=http%3A%2F%2Fbroker.localhost%3A8080%2Frealms%2Fportal%2Fbroker%2Funivali%2Fendpoint&code_challenge=unYp04lK06VG1gUOtUDyKF7iWEqL7pc95Y9mj12PQbg&code_challenge_method=S256&nonce=8R5zMqZxoW189sopgAweWg"
+ },
+ {
+  "t": 1796038420.1455412,
+  "metodo": "GET",
+  "url": "http://idp.localhost:8081/realms/univali/protocol/openid-connect/auth?scope=openid+profile+email&state=0ezSvuby-7aVEyHV9M37UmxPM0GKoO-yVH_q2YCNdug.C22ab72MoBc.c57KB_clSPGm959BgaSYLg.eyJydSI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTk5OS9jYWxsYmFjayIsInJ0IjoiY29kZSIsInN0IjoieHl6MTIzIn0&response_type=code&client_id=portal-broker&redirect_uri=http%3A%2F%2Fbroker.localhost%3A8080%2Frealms%2Fportal%2Fbroker%2Funivali%2Fendpoint&code_challenge=unYp04lK06VG1gUOtUDyKF7iWEqL7pc95Y9mj12PQbg&code_challenge_method=S256&nonce=8R5zMqZxoW189sopgAweWg",
+  "status": 200,
+  "location": ""
+ },
+ {
+  "t": 1796038420.6173708,
+  "metodo": "POST",
+  "url": "http://idp.localhost:8081/realms/univali/login-actions/authenticate?session_code=VY2i…&execution=01bf1cd5-291e-42a4-9812-6166db1bbb9f&client_id=portal-broker&tab_id=PQ3QF5IzaOo&client_data=eyJydSI6Imh0dHA6Ly9icm9rZXIubG9jYWxob3N0OjgwODAvcmVhbG1zL3BvcnRhbC9icm9rZXIvdW5pdmFsaS9lbmRwb2ludCIsInJ0IjoiY29kZSIsInN0IjoiMGV6U3Z1YnktN2FWRXlIVjlNMzdVbXhQTTBHS29PLXlWSF9xMllDTmR1Zy5DMjJhYjcyTW9CYy5jNTdLQl9jbFNQR205NTlCZ2FTWUxnLmV5SnlkU0k2SW1oMGRIQTZMeTlzYjJOaGJHaHZjM1E2T1RrNU9TOWpZV3hzWW1GamF5SXNJbkowSWpvaVkyOWtaU0lzSW5OMElqb2llSGw2TVRJekluMCJ9",
+  "status": 302,
+  "location": "http://broker.localhost:8080/realms/portal/broker/univali/endpoint?state=0ezSvuby-7aVEyHV9M37UmxPM0GKoO-yVH_q2YCNdug.C22ab72MoBc.c57KB_clSPGm959BgaSYLg.eyJydSI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTk5OS9jYWxsYmFjayIsInJ0IjoiY29kZSIsInN0IjoieHl6MTIzIn0&session_state=HiAnFahYBLf9o04YSReBiX4W&iss=http%3A%2F%2Fidp.localhost%3A8081%2Frealms%2Funivali&code=1ad3…"
+ },
+ {
+  "t": 1796038420.6937826,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/broker/univali/endpoint?state=0ezSvuby-7aVEyHV9M37UmxPM0GKoO-yVH_q2YCNdug.C22ab72MoBc.c57KB_clSPGm959BgaSYLg.eyJydSI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTk5OS9jYWxsYmFjayIsInJ0IjoiY29kZSIsInN0IjoieHl6MTIzIn0&session_state=HiAnFahYBLf9o04YSReBiX4W&iss=http%3A%2F%2Fidp.localhost%3A8081%2Frealms%2Funivali&code=1ad3…",
+  "status": 302,
+  "location": "http://broker.localhost:8080/realms/portal/login-actions/first-broker-login?client_id=cliente-teste&tab_id=C22ab72MoBc&client_data=eyJydSI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTk5OS9jYWxsYmFjayIsInJ0IjoiY29kZSIsInN0IjoieHl6MTIzIn0"
+ },
+ {
+  "t": 1796038420.7214704,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/login-actions/first-broker-login?client_id=cliente-teste&tab_id=C22ab72MoBc&client_data=eyJydSI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTk5OS9jYWxsYmFjayIsInJ0IjoiY29kZSIsInN0IjoieHl6MTIzIn0",
+  "status": 302,
+  "location": "http://broker.localhost:8080/realms/portal/broker/after-first-broker-login?session_code=YeB5…&client_id=cliente-teste&tab_id=C22ab72MoBc&client_data=eyJydSI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTk5OS9jYWxsYmFjayIsInJ0IjoiY29kZSIsInN0IjoieHl6MTIzIn0"
+ },
+ {
+  "t": 1796038420.7355206,
+  "metodo": "GET",
+  "url": "http://broker.localhost:8080/realms/portal/broker/after-first-broker-login?session_code=YeB5…&client_id=cliente-teste&tab_id=C22ab72MoBc&client_data=eyJydSI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTk5OS9jYWxsYmFjayIsInJ0IjoiY29kZSIsInN0IjoieHl6MTIzIn0",
+  "status": 302,
+  "location": "http://localhost:9999/callback?state=xyz123&session_state=01MpPu_1b44P99arbx6reg3R&iss=http%3A%2F%2Fbroker.localhost%3A8080%2Frealms%2Fportal&code=b915…"
+ },
+ {
+  "t": 1796038420.7581475,
+  "metodo": "GET",
+  "url": "http://localhost:9999/callback?state=xyz123&session_state=01MpPu_1b44P99arbx6reg3R&iss=http%3A%2F%2Fbroker.localhost%3A8080%2Frealms%2Fportal&code=b915…",
+  "status": null,
+  "location": ""
+ }
+]

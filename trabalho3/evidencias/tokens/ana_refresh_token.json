@@ -1,0 +1,24 @@
+{
+  "cabecalho": {
+    "alg": "HS512",
+    "typ": "JWT",
+    "kid": "a8371a3c-562c-4aba-b11e-0e7e0eca13d1"
+  },
+  "payload": {
+    "exp": 1796040216,
+    "iat": 1796038416,
+    "jti": "36c4bb0a-a6b7-f6bf-4278-4f94ecfa60e3",
+    "iss": "http://broker.localhost:8080/realms/portal",
+    "aud": "http://broker.localhost:8080/realms/portal",
+    "sub": "ab2aa019-a0df-4f64-8722-1c12dc1b39a6",
+    "typ": "Refresh",
+    "azp": "cliente-teste",
+    "sid": "tIHjevwKvwfizSjGvVDzlkNo",
+    "scope": "openid email web-origins profile roles basic acr",
+    "aud_x": [
+      "api-notas",
+      "account"
+    ],
+    "prov": "default"
+  }
+}

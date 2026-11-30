@@ -1,0 +1,11 @@
+# 30/11/2026 08:33:33 (UTC-03)
+$ curl -s $BROKER/certs | $JSON --chaves
+kid=zw_n3YIQciPqup1KQJzuF575Pr0g6puhHF_Yl1T98oI  kty=RSA  alg=RSA-OAEP  use=enc
+kid=TxOiK1mtXiEkeNaeL_ht_HY7FBZlOngDKw_Edllt_iM  kty=RSA  alg=RS256  use=sig
+$ curl -s http://idp.localhost:8081/realms/univali/protocol/openid-connect/certs | $JSON --chaves
+kid=jAl4wZqyVQ7ijbFlZBNhp0aJ7RAc7pcnspq0tSCJR2Q  kty=RSA  alg=RSA-OAEP  use=enc
+kid=QB-mwZoKVIuKMNJf95juVCD48occ2u4ml4IoDE34PSs  kty=RSA  alg=RS256  use=sig
+$ curl -s http://idp.localhost:8081/realms/univali/.well-known/openid-configuration | $JSON issuer
+{
+  "issuer": "http://idp.localhost:8081/realms/univali"
+}

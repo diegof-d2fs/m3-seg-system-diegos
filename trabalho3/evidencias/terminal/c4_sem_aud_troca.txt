@@ -1,0 +1,6 @@
+# 30/11/2026 08:35:52 (UTC-03)
+$ CODE='0235…'
+$ curl -s -u "$CLIENTE:$SEGREDO" -d grant_type=authorization_code -d "code=$CODE" -d "redirect_uri=$REDIRECT" -d "code_verifier=$VERIFIER" $BROKER/token > tokens.json
+$ AT=$($LAB campo access_token < tokens.json)
+$ RT=$($LAB campo refresh_token < tokens.json)
+$ IDT=$($LAB campo id_token < tokens.json)

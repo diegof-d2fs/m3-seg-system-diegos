@@ -1,0 +1,24 @@
+# Segredos e ambiente local (nunca versionar)
+.env
+*.env
+segredos*
+secrets*
+trabalho3/.env
+
+# Saída bruta com tokens completos (fica fora do repositório)
+tokens.json
+device.json
+device_tokens.json
+renovado.json
+c2a.json
+*.tokens.json
+*.pkce
+*.device_code
+
+# Python e virtualenv
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/

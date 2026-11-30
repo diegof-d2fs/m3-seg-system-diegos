@@ -132,7 +132,7 @@ No provedor de origem, o mapeador de atributo do cliente portal-broker inclui o 
     ("B-Q5", "Por que email_verified aparece como false no broker", """\
 O e-mail é verificado no provedor de origem, mas o broker não confia nessa afirmação por padrão, porque a opção Trust Email do provedor foi mantida desligada. Sem confiança explícita, o broker trata o e-mail recebido como não verificado e registra email_verified como false na conta federada. Ligar Trust Email faria o broker aceitar a verificação da origem, o que só é adequado quando a origem é confiável para essa afirmação."""),
     ("B-Q6", "Tempo de vida do code, dos tokens e da sessão", """\
-No ambiente, o code vale cerca de 60 segundos e só pode ser usado uma vez; o access token vale 300 segundos; o refresh token e a sessão ociosa expiram em 1800 segundos, e a sessão tem duração máxima de 36000 segundos. Esses valores são configurados em Realm settings, nas abas de tokens e de sessões, e foram reduzidos quando o experimento pediu, para evidenciar o efeito do tempo de vida curto."""),
+No ambiente, o code vale cerca de 60 segundos e só pode ser usado uma vez; o access token vale 300 segundos; o refresh token e a sessão ociosa expiram em 1800 segundos, e a sessão tem duração máxima de 36000 segundos. Esses valores são configurados em Realm settings, nas abas de tokens e de sessões. No experimento C5 o tempo de vida do access token foi reduzido de forma temporária para 120 segundos, e o token emitido passou a trazer expires_in igual a 120 e diferença de 120 segundos entre exp e iat."""),
     ("B-Q7", "Validação local do JWT frente à introspecção", """\
 A validação local confere a assinatura com o JWKS e a validade temporal sem consultar o provedor, o que é rápido e escala bem, mas não percebe uma revogação ocorrida antes da expiração. A introspecção pergunta ao provedor se o token continua ativo, o que reflete revogações de imediato ao custo de uma chamada de rede por verificação. O cliente que faz a introspecção precisa se autenticar porque a resposta revela informações do token e porque o endpoint aplica a regra de audiência, respondendo apenas a quem está autorizado a consultar aquele token."""),
 ]
@@ -178,7 +178,7 @@ PARTE_C = [
      "Testar uma redirect URI não cadastrada e o efeito de cadastrar um curinga.",
      "A autorização com redirect_uri apontando para evil.localhost foi recusada com erro de redirect inválido, e a tela de erro retornou status 400. Com o curinga cadastrado temporariamente, o redirecionamento entregou o code ao endereço evil.localhost.",
      "O Keycloak compara a redirect_uri com a lista exata cadastrada e recusa qualquer URI não registrada. A URI exata é a defesa; o curinga reabre o risco de open redirect e roubo do code.",
-     "Com o curinga, o code é entregue a um endereço arbitrário, o que permite o roubo do code; por isso a URI exata foi restaurada.",
+     "Com o curinga, o code foi entregue a um endereço arbitrário, o que permite o roubo do code; a URI exata http://localhost:9999/callback foi restaurada logo após o teste.",
      "Evitar curingas em redirect URIs e manter a lista restrita ao estritamente necessário."),
     ("C7", "Força bruta no provedor de origem", "CWE-307 / A07", "Spoofing e Denial of Service / Disponibilidade",
      "Observar o bloqueio temporário após falhas sucessivas e a mensagem genérica de erro.",
